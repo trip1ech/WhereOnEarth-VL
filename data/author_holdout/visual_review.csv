@@ -1,0 +1,73 @@
+candidate,id,country,decision,notes
+1,489113365567707,US,include,Residential street with utility lines
+2,764727120884988,BR,include,Curved highway with lens rim and dashboard visible
+3,464476304820312,AU,include,Residential road in low light with car hood visible
+4,237962241451337,MX,include,Gravel road bordering forest
+5,295487235586077,RU,include,Snowy street with houses and roadside fences
+6,2950924581810518,IN,include,Tree-lined highway with road markings signage and capture vehicle
+7,1147079779552167,JP,include,Tunnel showing lane markings and guardrails
+8,3691897527605021,CA,include,Outdoor walkway beside building with photographer clothing in frame
+9,294790745594327,ES,include,Dark backlit highway with recognizable road
+10,293442282420347,GB,include,Rainy residential street with windshield smudges
+11,3021891311469197,PT,include,Forest highway with edge of car hood
+12,1034556280409841,TR,include,Urban at-grade intersection and road signs
+13,305594951240743,AR,include,Street partially occluded on right side with road clearly visible
+14,172488994793740,CL,include,Street with windshield reflections and hood sticker
+15,494529601695744,ID,exclude,Navigation HUD displays latitude longitude and route
+16,846094272651580,NO,include,Low-light street with car hood and windshield tint
+17,668998831379607,NZ,include,Rural gravel road with car hood and lens occlusion
+18,218775719698365,TH,include,Highway with dashboard visible
+19,211893897190281,BG,include,City street with apartment blocks
+20,2992791674299282,EG,include,Suburban highway with dashboard and windshield tint
+21,472933560683535,ET,include,Mountain dirt road with capture vehicle hood
+22,309831067185068,FR,include,Public footpath alongside road
+23,470533114018261,GR,include,Highway with right-edge occlusion and directional road sign
+24,2547101302258650,IR,include,Rural highway with capture vehicle visible
+25,953888611819687,IT,include,Residential street with road signs and lens vignetting
+26,580491622939421,MG,include,Remote dirt track with wheel ruts and sparse clues
+27,185675826709169,MM,include,Street with car hood and side mirror
+28,158575053454798,PE,include,Road between houses and construction site
+29,217489886804893,PK,include,Narrow alley with hazy windshield
+30,545774006616625,SE,include,Gravel road through forest
+31,116003954472737,BY,include,Country road with windshield inspection sticker
+32,3287267538187519,CN,include,Storefronts with Chinese signage
+33,764896447530805,CY,include,Street with side window frame and purple car hood
+34,360270872953286,FI,include,Forest road with windshield wipers and car hood
+35,480826559825677,GF,include,Rural road with windshield reflection and white car hood
+36,247212563851961,GH,include,Highway with blurred vehicles and lane markings
+37,520458562734779,KR,include,Alleyway with Korean signage
+38,821322645150025,NG,include,Muddy residential road
+39,8636953276322496,NP,include,Urban road with capture motorcycle instrument cluster
+40,754839602247324,PL,include,Narrow residential road
+41,317729019823265,SL,include,Dirt lane between compound walls
+42,810870836214719,UG,include,Market road with capture vehicle visible
+43,941460389988650,VN,exclude,Covered building entrance with unclear street or public path
+44,215286497344871,ZM,include,Highway with large capture vehicle hood
+45,484293909726906,BD,include,Country road with capture vehicle frame on right
+46,788096422148572,BO,include,Urban residential street from low camera angle
+47,284811506679249,CI,include,Roadside sign displaying a place name
+48,628752751556395,DE,include,Highway with noticeable windshield tint and car hood
+49,213927817328762,DK,include,Residential street
+50,1103570836822240,EC,include,Gravel road with windshield sticker and dashboard
+51,526065675505659,IE,include,Residential road with dashboard visible
+52,1930640880449352,KZ,include,Mountain track with dashboard and sun glare
+53,1424967647865235,MA,exclude,Desert tourist photo with no recognizable road or path
+54,230346985565595,MD,include,Queued traffic on road with car hood and signage
+55,258207150106429,ML,include,Rural dirt road with window edge visible
+56,941759176612137,MN,include,Rainy highway with heavy raindrops on windshield and car hood
+57,779953709328933,MT,exclude,Private terrace without street-view perspective
+58,164478408862531,MY,include,City street with rearview mirror and dashboard
+59,703184410550403,MZ,include,Grassy footpath with sparse clues
+60,203550248262507,PH,include,Road with surrounding residential buildings
+61,1440746926286227,RO,include,Low-light residential road with car hood
+62,498959231242707,SA,exclude,Severely out-of-focus night shot with unrecognizable scene structure
+63,914655639092075,SN,include,Curve on suburban road
+64,1234929926997580,TW,include,Paved woodland footpath
+65,775335703170591,TZ,include,Residential road with windshield reflection and dashboard
+66,538882534158723,VU,exclude,Foreground roof or debris with no recognizable road or path
+67,439339721064451,US,include,Suburban highway intersection with distant road signs
+68,423366602894787,BR,include,Highway with capture vehicle and window edge
+69,868412567050235,AU,include,Suburban residential road with capture vehicle
+70,3811902805544775,MX,include,Side view of commercial street with capture vehicle mirror on left
+71,606749490391404,RU,include,Snowy sidewalk with strong color cast
+72,525991088399205,US,include,Rural highway with road signs and car hood

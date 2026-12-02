@@ -1,0 +1,3545 @@
+{
+  "scale": {
+    "n_images": 10000,
+    "n_bank_crops": 56582,
+    "n_countries": 202,
+    "n_creators": 2958,
+    "elapsed_min": 31.32,
+    "locked_val14_knn": {
+      "topk": 35,
+      "tau": 0.06
+    }
+  },
+  "mcq_table": {
+    "A_SC_frozen_10k": {
+      "val14_t1": 11.25,
+      "val14_t5": 25.79,
+      "solo": {
+        "all_pct": 51.97,
+        "nontxt_pct": 53.76,
+        "txt_pct": 47.06
+      },
+      "plus_base8b": {
+        "all": 54.33,
+        "nt": 51.61,
+        "tx": 61.76
+      },
+      "plus_base8b_65_35": {
+        "all": 55.12,
+        "nt": 52.69,
+        "tx": 61.76
+      },
+      "plus_hierep1": {
+        "all": 53.54,
+        "nt": 50.54,
+        "tx": 61.76
+      }
+    },
+    "A_DINO_frozen_10k": {
+      "val14_t1": 9.77,
+      "val14_t5": 23.92,
+      "solo": {
+        "all_pct": 51.18,
+        "nontxt_pct": 53.76,
+        "txt_pct": 44.12
+      },
+      "plus_base8b": {
+        "all": 51.97,
+        "nt": 47.31,
+        "tx": 64.71
+      },
+      "plus_base8b_65_35": {
+        "all": 52.76,
+        "nt": 48.39,
+        "tx": 64.71
+      },
+      "plus_hierep1": {
+        "all": 57.48,
+        "nt": 54.84,
+        "tx": 64.71
+      }
+    },
+    "A_DUAL_frozen_10k": {
+      "val14_t1": 11.5,
+      "val14_t5": 26.97,
+      "solo": {
+        "all_pct": 51.18,
+        "nontxt_pct": 56.99,
+        "txt_pct": 35.29
+      },
+      "plus_base8b": {
+        "all": 55.12,
+        "nt": 51.61,
+        "tx": 64.71
+      },
+      "plus_base8b_65_35": {
+        "all": 57.48,
+        "nt": 54.84,
+        "tx": 64.71
+      },
+      "plus_hierep1": {
+        "all": 56.69,
+        "nt": 55.91,
+        "tx": 58.82
+      }
+    },
+    "B1_SC_proj_10k": {
+      "val14_t1": 16.32,
+      "val14_t5": 35.55,
+      "solo": {
+        "all_pct": 52.76,
+        "nontxt_pct": 58.06,
+        "txt_pct": 38.24
+      },
+      "plus_base8b": {
+        "all": 54.33,
+        "nt": 49.46,
+        "tx": 67.65
+      },
+      "plus_base8b_65_35": {
+        "all": 54.33,
+        "nt": 49.46,
+        "tx": 67.65
+      },
+      "plus_hierep1": {
+        "all": 58.27,
+        "nt": 56.99,
+        "tx": 61.76
+      }
+    },
+    "B2_DINO_proj_10k": {
+      "val14_t1": 12.85,
+      "val14_t5": 33.11,
+      "solo": {
+        "all_pct": 54.33,
+        "nontxt_pct": 54.84,
+        "txt_pct": 52.94
+      },
+      "plus_base8b": {
+        "all": 55.12,
+        "nt": 50.54,
+        "tx": 67.65
+      },
+      "plus_base8b_65_35": {
+        "all": 56.69,
+        "nt": 52.69,
+        "tx": 67.65
+      },
+      "plus_hierep1": {
+        "all": 59.84,
+        "nt": 56.99,
+        "tx": 67.65
+      }
+    },
+    "B3_DUAL_s0_10k": {
+      "val14_t1": 17.02,
+      "val14_t5": 38.09,
+      "solo": {
+        "all_pct": 58.27,
+        "nontxt_pct": 59.14,
+        "txt_pct": 55.88
+      },
+      "plus_base8b": {
+        "all": 56.69,
+        "nt": 52.69,
+        "tx": 67.65
+      },
+      "plus_base8b_65_35": {
+        "all": 56.69,
+        "nt": 52.69,
+        "tx": 67.65
+      },
+      "plus_hierep1": {
+        "all": 55.91,
+        "nt": 52.69,
+        "tx": 64.71
+      }
+    },
+    "B3_DUAL_ens3_10k": {
+      "val14_t1": 17.92,
+      "val14_t5": 39.09,
+      "solo": {
+        "all_pct": 59.06,
+        "nontxt_pct": 59.14,
+        "txt_pct": 58.82
+      },
+      "plus_base8b": {
+        "all": 59.84,
+        "nt": 56.99,
+        "tx": 67.65
+      },
+      "plus_base8b_65_35": {
+        "all": 59.84,
+        "nt": 56.99,
+        "tx": 67.65
+      },
+      "plus_hierep1": {
+        "all": 58.27,
+        "nt": 55.91,
+        "tx": 64.71
+      }
+    }
+  },
+  "cat_board": [
+    {
+      "cat_id": "road_marking",
+      "n_bank": 4987,
+      "n_val": 495,
+      "frozen_t5": 42.8,
+      "sc_t1": 27.9,
+      "sc_t5": 53.7,
+      "ens_t1": 32.3,
+      "ens_t5": 55.8,
+      "gain_vs_sc_t5": 2.1
+    },
+    {
+      "cat_id": "fence_wall",
+      "n_bank": 8283,
+      "n_val": 827,
+      "frozen_t5": 37.2,
+      "sc_t1": 25.4,
+      "sc_t5": 49.0,
+      "ens_t1": 23.6,
+      "ens_t5": 49.7,
+      "gain_vs_sc_t5": 0.7
+    },
+    {
+      "cat_id": "soil_surface",
+      "n_bank": 2483,
+      "n_val": 245,
+      "frozen_t5": 29.4,
+      "sc_t1": 19.6,
+      "sc_t5": 43.7,
+      "ens_t1": 20.0,
+      "ens_t5": 47.3,
+      "gain_vs_sc_t5": 3.6
+    },
+    {
+      "cat_id": "vegetation",
+      "n_bank": 6443,
+      "n_val": 601,
+      "frozen_t5": 28.5,
+      "sc_t1": 17.1,
+      "sc_t5": 38.3,
+      "ens_t1": 18.8,
+      "ens_t5": 41.6,
+      "gain_vs_sc_t5": 3.3
+    },
+    {
+      "cat_id": "vehicle",
+      "n_bank": 3901,
+      "n_val": 378,
+      "frozen_t5": 24.9,
+      "sc_t1": 17.2,
+      "sc_t5": 34.7,
+      "ens_t1": 18.3,
+      "ens_t5": 38.6,
+      "gain_vs_sc_t5": 3.9
+    },
+    {
+      "cat_id": "utility_pole",
+      "n_bank": 5508,
+      "n_val": 517,
+      "frozen_t5": 25.1,
+      "sc_t1": 11.6,
+      "sc_t5": 29.4,
+      "ens_t1": 15.7,
+      "ens_t5": 37.9,
+      "gain_vs_sc_t5": 8.5
+    },
+    {
+      "cat_id": "guardrail",
+      "n_bank": 3373,
+      "n_val": 318,
+      "frozen_t5": 24.2,
+      "sc_t1": 17.9,
+      "sc_t5": 37.1,
+      "ens_t1": 17.9,
+      "ens_t5": 37.1,
+      "gain_vs_sc_t5": 0.0
+    },
+    {
+      "cat_id": "streetlight",
+      "n_bank": 5755,
+      "n_val": 557,
+      "frozen_t5": 26.2,
+      "sc_t1": 14.0,
+      "sc_t5": 32.0,
+      "ens_t1": 15.6,
+      "ens_t5": 37.0,
+      "gain_vs_sc_t5": 5.0
+    },
+    {
+      "cat_id": "building_roof",
+      "n_bank": 3517,
+      "n_val": 374,
+      "frozen_t5": 25.1,
+      "sc_t1": 11.5,
+      "sc_t5": 28.6,
+      "ens_t1": 13.4,
+      "ens_t5": 35.6,
+      "gain_vs_sc_t5": 7.0
+    },
+    {
+      "cat_id": "curb_sidewalk",
+      "n_bank": 1196,
+      "n_val": 130,
+      "frozen_t5": 23.8,
+      "sc_t1": 10.8,
+      "sc_t5": 32.3,
+      "ens_t1": 12.3,
+      "ens_t5": 31.5,
+      "gain_vs_sc_t5": -0.8
+    },
+    {
+      "cat_id": "bollard",
+      "n_bank": 1791,
+      "n_val": 180,
+      "frozen_t5": 20.0,
+      "sc_t1": 8.3,
+      "sc_t5": 20.6,
+      "ens_t1": 11.7,
+      "ens_t5": 28.9,
+      "gain_vs_sc_t5": 8.3
+    },
+    {
+      "cat_id": "license_plate",
+      "n_bank": 3438,
+      "n_val": 361,
+      "frozen_t5": 16.3,
+      "sc_t1": 9.7,
+      "sc_t5": 23.8,
+      "ens_t1": 12.7,
+      "ens_t5": 27.4,
+      "gain_vs_sc_t5": 3.6
+    },
+    {
+      "cat_id": "road_sign",
+      "n_bank": 2477,
+      "n_val": 250,
+      "frozen_t5": 14.8,
+      "sc_t1": 7.2,
+      "sc_t5": 22.8,
+      "ens_t1": 9.6,
+      "ens_t5": 25.6,
+      "gain_vs_sc_t5": 2.8
+    },
+    {
+      "cat_id": "text_sign",
+      "n_bank": 3430,
+      "n_val": 385,
+      "frozen_t5": 12.5,
+      "sc_t1": 8.6,
+      "sc_t5": 21.0,
+      "ens_t1": 10.1,
+      "ens_t5": 22.9,
+      "gain_vs_sc_t5": 1.9
+    }
+  ],
+  "locked_from_ah66": {
+    "alpha": 0.25,
+    "lambda": 0.5,
+    "ah66_base_gs1": 3477.1,
+    "ah66_best_gs1": 3582.4
+  },
+  "ah66_grid": [
+    {
+      "alpha": 0.0,
+      "lam": 0.15,
+      "gs1": 3571.7,
+      "gs2": 3576.4,
+      "cc1_pct": 68.18,
+      "n_flips": 6
+    },
+    {
+      "alpha": 0.0,
+      "lam": 0.2,
+      "gs1": 3566.1,
+      "gs2": 3570.8,
+      "cc1_pct": 71.21,
+      "n_flips": 9
+    },
+    {
+      "alpha": 0.0,
+      "lam": 0.25,
+      "gs1": 3566.1,
+      "gs2": 3570.8,
+      "cc1_pct": 71.21,
+      "n_flips": 10
+    },
+    {
+      "alpha": 0.0,
+      "lam": 0.3,
+      "gs1": 3573.9,
+      "gs2": 3578.5,
+      "cc1_pct": 72.73,
+      "n_flips": 13
+    },
+    {
+      "alpha": 0.0,
+      "lam": 0.35,
+      "gs1": 3579.2,
+      "gs2": 3583.9,
+      "cc1_pct": 72.73,
+      "n_flips": 13
+    },
+    {
+      "alpha": 0.0,
+      "lam": 0.4,
+      "gs1": 3538.8,
+      "gs2": 3543.4,
+      "cc1_pct": 71.21,
+      "n_flips": 14
+    },
+    {
+      "alpha": 0.0,
+      "lam": 0.5,
+      "gs1": 3526.3,
+      "gs2": 3530.9,
+      "cc1_pct": 69.7,
+      "n_flips": 15
+    },
+    {
+      "alpha": 0.25,
+      "lam": 0.15,
+      "gs1": 3554.8,
+      "gs2": 3559.5,
+      "cc1_pct": 66.67,
+      "n_flips": 5
+    },
+    {
+      "alpha": 0.25,
+      "lam": 0.2,
+      "gs1": 3563.0,
+      "gs2": 3567.6,
+      "cc1_pct": 69.7,
+      "n_flips": 7
+    },
+    {
+      "alpha": 0.25,
+      "lam": 0.25,
+      "gs1": 3566.1,
+      "gs2": 3570.8,
+      "cc1_pct": 71.21,
+      "n_flips": 9
+    },
+    {
+      "alpha": 0.25,
+      "lam": 0.3,
+      "gs1": 3579.1,
+      "gs2": 3583.7,
+      "cc1_pct": 74.24,
+      "n_flips": 12
+    },
+    {
+      "alpha": 0.25,
+      "lam": 0.35,
+      "gs1": 3579.1,
+      "gs2": 3583.7,
+      "cc1_pct": 74.24,
+      "n_flips": 12
+    },
+    {
+      "alpha": 0.25,
+      "lam": 0.4,
+      "gs1": 3579.1,
+      "gs2": 3583.7,
+      "cc1_pct": 74.24,
+      "n_flips": 12
+    },
+    {
+      "alpha": 0.25,
+      "lam": 0.5,
+      "gs1": 3582.4,
+      "gs2": 3587.0,
+      "cc1_pct": 71.21,
+      "n_flips": 14
+    },
+    {
+      "alpha": 0.35,
+      "lam": 0.15,
+      "gs1": 3554.8,
+      "gs2": 3559.5,
+      "cc1_pct": 66.67,
+      "n_flips": 5
+    },
+    {
+      "alpha": 0.35,
+      "lam": 0.2,
+      "gs1": 3563.0,
+      "gs2": 3567.6,
+      "cc1_pct": 69.7,
+      "n_flips": 7
+    },
+    {
+      "alpha": 0.35,
+      "lam": 0.25,
+      "gs1": 3566.2,
+      "gs2": 3570.8,
+      "cc1_pct": 71.21,
+      "n_flips": 8
+    },
+    {
+      "alpha": 0.35,
+      "lam": 0.3,
+      "gs1": 3579.1,
+      "gs2": 3583.7,
+      "cc1_pct": 74.24,
+      "n_flips": 12
+    },
+    {
+      "alpha": 0.35,
+      "lam": 0.35,
+      "gs1": 3579.1,
+      "gs2": 3583.7,
+      "cc1_pct": 74.24,
+      "n_flips": 12
+    },
+    {
+      "alpha": 0.35,
+      "lam": 0.4,
+      "gs1": 3582.2,
+      "gs2": 3586.9,
+      "cc1_pct": 72.73,
+      "n_flips": 13
+    },
+    {
+      "alpha": 0.35,
+      "lam": 0.5,
+      "gs1": 3582.2,
+      "gs2": 3586.9,
+      "cc1_pct": 72.73,
+      "n_flips": 13
+    }
+  ],
+  "test300_locked": {
+    "osv5m_baseline": {
+      "gs1": 2590.1,
+      "med_km": 804.4
+    },
+    "streetclip_25k": {
+      "gs1": 2907.5,
+      "gs2": 2953.6,
+      "cc1_pct": 48.0,
+      "cc1_n": 144,
+      "cc2_pct": 48.67,
+      "cc2_n": 146,
+      "med1_km": 570.3,
+      "med2_km": 552.5,
+      "le25_1": 8,
+      "le200_1": 73,
+      "le750_1": 174,
+      "le25_2": 10,
+      "le200_2": 78,
+      "le750_2": 178,
+      "n_flips": 0,
+      "flip_wins": 0
+    },
+    "streetclip_plus_v2": {
+      "gs1": 2890.9,
+      "gs2": 2938.1,
+      "cc1_pct": 43.67,
+      "cc1_n": 131,
+      "cc2_pct": 44.0,
+      "cc2_n": 132,
+      "med1_km": 601.0,
+      "med2_km": 556.7,
+      "le25_1": 7,
+      "le200_1": 62,
+      "le750_1": 174,
+      "le25_2": 9,
+      "le200_2": 68,
+      "le750_2": 178,
+      "n_flips": 184,
+      "flip_wins": 80
+    },
+    "hier_fovea_ep1": {
+      "gs1": 2971.8,
+      "gs2": 2991.7,
+      "cc1_pct": 48.67,
+      "cc1_n": 146,
+      "cc2_pct": 48.67,
+      "cc2_n": 146,
+      "med1_km": 534.6,
+      "med2_km": 514.5,
+      "le25_1": 7,
+      "le200_1": 75,
+      "le750_1": 179,
+      "le25_2": 8,
+      "le200_2": 77,
+      "le750_2": 180,
+      "n_flips": 0,
+      "flip_wins": 0
+    },
+    "hier_fovea_plus_v2_locked": {
+      "gs1": 2951.9,
+      "gs2": 2970.2,
+      "cc1_pct": 48.67,
+      "cc1_n": 146,
+      "cc2_pct": 48.33,
+      "cc2_n": 145,
+      "med1_km": 544.2,
+      "med2_km": 525.1,
+      "le25_1": 7,
+      "le200_1": 73,
+      "le750_1": 175,
+      "le25_2": 8,
+      "le200_2": 75,
+      "le750_2": 176,
+      "n_flips": 71,
+      "flip_wins": 32
+    },
+    "h2h_vs_osv5m": {
+      "wins": 176,
+      "losses": 121,
+      "ties": 3
+    },
+    "backbone_cmp_locked": {
+      "A_SC_frozen_10k": {
+        "gs1": 2900.4,
+        "gs2": 2924.8,
+        "cc1_pct": 46.67,
+        "cc1_n": 140,
+        "cc2_pct": 46.67,
+        "cc2_n": 140,
+        "med1_km": 561.9,
+        "med2_km": 552.7,
+        "le25_1": 5,
+        "le200_1": 70,
+        "le750_1": 171,
+        "le25_2": 6,
+        "le200_2": 72,
+        "le750_2": 173,
+        "n_flips": 67,
+        "flip_wins": 26
+      },
+      "A_DINO_frozen_10k": {
+        "gs1": 2924.7,
+        "gs2": 2954.0,
+        "cc1_pct": 46.33,
+        "cc1_n": 139,
+        "cc2_pct": 46.67,
+        "cc2_n": 140,
+        "med1_km": 543.1,
+        "med2_km": 504.3,
+        "le25_1": 7,
+        "le200_1": 71,
+        "le750_1": 174,
+        "le25_2": 8,
+        "le200_2": 74,
+        "le750_2": 176,
+        "n_flips": 77,
+        "flip_wins": 34
+      },
+      "A_DUAL_frozen_10k": {
+        "gs1": 2931.8,
+        "gs2": 2956.2,
+        "cc1_pct": 48.67,
+        "cc1_n": 146,
+        "cc2_pct": 48.67,
+        "cc2_n": 146,
+        "med1_km": 544.2,
+        "med2_km": 517.9,
+        "le25_1": 7,
+        "le200_1": 73,
+        "le750_1": 176,
+        "le25_2": 8,
+        "le200_2": 75,
+        "le750_2": 178,
+        "n_flips": 80,
+        "flip_wins": 35
+      },
+      "B1_SC_proj_10k": {
+        "gs1": 2948.6,
+        "gs2": 2972.9,
+        "cc1_pct": 50.33,
+        "cc1_n": 151,
+        "cc2_pct": 50.33,
+        "cc2_n": 151,
+        "med1_km": 534.6,
+        "med2_km": 510.3,
+        "le25_1": 6,
+        "le200_1": 76,
+        "le750_1": 173,
+        "le25_2": 7,
+        "le200_2": 78,
+        "le750_2": 175,
+        "n_flips": 66,
+        "flip_wins": 29
+      },
+      "B2_DINO_proj_10k": {
+        "gs1": 2982.4,
+        "gs2": 3006.7,
+        "cc1_pct": 48.0,
+        "cc1_n": 144,
+        "cc2_pct": 48.0,
+        "cc2_n": 144,
+        "med1_km": 527.6,
+        "med2_km": 503.1,
+        "le25_1": 7,
+        "le200_1": 74,
+        "le750_1": 178,
+        "le25_2": 8,
+        "le200_2": 76,
+        "le750_2": 180,
+        "n_flips": 69,
+        "flip_wins": 35
+      },
+      "B3_DUAL_ens3_10k": {
+        "gs1": 2951.9,
+        "gs2": 2970.2,
+        "cc1_pct": 48.67,
+        "cc1_n": 146,
+        "cc2_pct": 48.33,
+        "cc2_n": 145,
+        "med1_km": 544.2,
+        "med2_km": 525.1,
+        "le25_1": 7,
+        "le200_1": 73,
+        "le750_1": 175,
+        "le25_2": 8,
+        "le200_2": 75,
+        "le750_2": 176,
+        "n_flips": 71,
+        "flip_wins": 32
+      }
+    },
+    "bayes_debiased_locked": {
+      "B1_SC_proj_10k": {
+        "gs1": 2977.3,
+        "gs2": 3001.7,
+        "cc1_pct": 50.7,
+        "cc2_pct": 50.7,
+        "med1_km": 510.3,
+        "med2_km": 487.8,
+        "err_corr_pct": 38.5
+      },
+      "B2_DINO_proj_10k": {
+        "gs1": 2990.5,
+        "gs2": 3008.8,
+        "cc1_pct": 47.7,
+        "cc2_pct": 47.3,
+        "med1_km": 501.6,
+        "med2_km": 485.7,
+        "err_corr_pct": 24.5
+      },
+      "B3_DUAL_ens3_10k": {
+        "gs1": 2974.0,
+        "gs2": 3000.3,
+        "cc1_pct": 48.7,
+        "cc2_pct": 48.7,
+        "med1_km": 510.3,
+        "med2_km": 487.8,
+        "err_corr_pct": 29.4
+      }
+    },
+    "flips_bayes_b3": [
+      {
+        "id": "579405943374150",
+        "true_cc": "NP",
+        "orig_cc": "LA",
+        "new_cc": "NP",
+        "orig_km": 2063.0,
+        "new_km": 12.1,
+        "delta_gs": 3704.1,
+        "n_cues": 5,
+        "cue_cats": [
+          "license_plate",
+          "vehicle",
+          "streetlight",
+          "vegetation",
+          "road_marking"
+        ]
+      },
+      {
+        "id": "755693628426129",
+        "true_cc": "CO",
+        "orig_cc": "GT",
+        "new_cc": "CO",
+        "orig_km": 2046.9,
+        "new_km": 139.5,
+        "delta_gs": 3285.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "vehicle",
+          "fence_wall",
+          "road_marking",
+          "soil_surface",
+          "curb_sidewalk"
+        ]
+      },
+      {
+        "id": "303869381273353",
+        "true_cc": "RO",
+        "orig_cc": "FR",
+        "new_cc": "HR",
+        "orig_km": 1311.3,
+        "new_km": 496.5,
+        "delta_gs": 1508.2,
+        "n_cues": 6,
+        "cue_cats": [
+          "building_roof",
+          "vegetation",
+          "vehicle",
+          "road_marking",
+          "fence_wall",
+          "streetlight"
+        ]
+      },
+      {
+        "id": "1113003805989210",
+        "true_cc": "RO",
+        "orig_cc": "RU",
+        "new_cc": "MD",
+        "orig_km": 923.4,
+        "new_km": 330.8,
+        "delta_gs": 1312.8,
+        "n_cues": 1,
+        "cue_cats": [
+          "fence_wall"
+        ]
+      },
+      {
+        "id": "1100496114235326",
+        "true_cc": "MG",
+        "orig_cc": "ZM",
+        "new_cc": "MZ",
+        "orig_km": 1862.4,
+        "new_km": 1017.0,
+        "delta_gs": 1094.0,
+        "n_cues": 3,
+        "cue_cats": [
+          "road_marking",
+          "fence_wall",
+          "soil_surface"
+        ]
+      },
+      {
+        "id": "576066920031684",
+        "true_cc": "VN",
+        "orig_cc": "CN",
+        "new_cc": "VN",
+        "orig_km": 574.6,
+        "new_km": 162.5,
+        "delta_gs": 1082.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "bollard",
+          "fence_wall",
+          "guardrail",
+          "utility_pole",
+          "road_marking"
+        ]
+      },
+      {
+        "id": "102843892317073",
+        "true_cc": "LA",
+        "orig_cc": "MM",
+        "new_cc": "LA",
+        "orig_km": 856.0,
+        "new_km": 403.9,
+        "delta_gs": 996.7,
+        "n_cues": 6,
+        "cue_cats": [
+          "utility_pole",
+          "fence_wall",
+          "guardrail",
+          "building_roof",
+          "road_marking",
+          "streetlight"
+        ]
+      },
+      {
+        "id": "274528671049929",
+        "true_cc": "DZ",
+        "orig_cc": "CY",
+        "new_cc": "GR",
+        "orig_km": 2591.1,
+        "new_km": 1513.4,
+        "delta_gs": 932.8,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "license_plate",
+          "text_sign",
+          "road_sign",
+          "streetlight",
+          "utility_pole"
+        ]
+      },
+      {
+        "id": "213296637010803",
+        "true_cc": "AT",
+        "orig_cc": "CH",
+        "new_cc": "AT",
+        "orig_km": 480.3,
+        "new_km": 152.9,
+        "delta_gs": 888.9,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "streetlight",
+          "fence_wall",
+          "road_marking",
+          "building_roof",
+          "utility_pole"
+        ]
+      },
+      {
+        "id": "1161490724351743",
+        "true_cc": "NL",
+        "orig_cc": "DK",
+        "new_cc": "NL",
+        "orig_km": 386.1,
+        "new_km": 92.7,
+        "delta_gs": 838.5,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "road_marking",
+          "road_sign",
+          "text_sign",
+          "building_roof",
+          "curb_sidewalk"
+        ]
+      },
+      {
+        "id": "876589856253587",
+        "true_cc": "PL",
+        "orig_cc": "CZ",
+        "new_cc": "PL",
+        "orig_km": 561.3,
+        "new_km": 247.1,
+        "delta_gs": 804.4,
+        "n_cues": 6,
+        "cue_cats": [
+          "soil_surface",
+          "streetlight",
+          "vegetation",
+          "building_roof",
+          "utility_pole",
+          "guardrail"
+        ]
+      },
+      {
+        "id": "4041068065958845",
+        "true_cc": "IT",
+        "orig_cc": "ES",
+        "new_cc": "IT",
+        "orig_km": 1276.5,
+        "new_km": 826.5,
+        "delta_gs": 748.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "license_plate",
+          "guardrail",
+          "vegetation",
+          "utility_pole",
+          "road_sign"
+        ]
+      },
+      {
+        "id": "496145641732633",
+        "true_cc": "BY",
+        "orig_cc": "LV",
+        "new_cc": "BY",
+        "orig_km": 389.1,
+        "new_km": 161.1,
+        "delta_gs": 635.7,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "vegetation",
+          "road_marking",
+          "building_roof",
+          "vegetation",
+          "fence_wall"
+        ]
+      },
+      {
+        "id": "909418342951807",
+        "true_cc": "EE",
+        "orig_cc": "PL",
+        "new_cc": "LT",
+        "orig_km": 818.1,
+        "new_km": 550.0,
+        "delta_gs": 568.7,
+        "n_cues": 6,
+        "cue_cats": [
+          "bollard",
+          "vehicle",
+          "license_plate",
+          "building_roof",
+          "soil_surface",
+          "fence_wall"
+        ]
+      },
+      {
+        "id": "360873282297562",
+        "true_cc": "IR",
+        "orig_cc": "UZ",
+        "new_cc": "IR",
+        "orig_km": 1541.6,
+        "new_km": 1193.3,
+        "delta_gs": 467.8,
+        "n_cues": 6,
+        "cue_cats": [
+          "text_sign",
+          "streetlight",
+          "license_plate",
+          "building_roof",
+          "utility_pole",
+          "road_marking"
+        ]
+      },
+      {
+        "id": "579383856327331",
+        "true_cc": "KG",
+        "orig_cc": "TJ",
+        "new_cc": "UZ",
+        "orig_km": 897.6,
+        "new_km": 682.1,
+        "delta_gs": 425.6,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "road_marking",
+          "guardrail",
+          "vegetation",
+          "curb_sidewalk",
+          "soil_surface"
+        ]
+      },
+      {
+        "id": "573833786914579",
+        "true_cc": "AR",
+        "orig_cc": "UY",
+        "new_cc": "AR",
+        "orig_km": 183.4,
+        "new_km": 50.5,
+        "delta_gs": 411.8,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "building_roof",
+          "utility_pole",
+          "license_plate",
+          "fence_wall",
+          "guardrail"
+        ]
+      },
+      {
+        "id": "499852017882879",
+        "true_cc": "PL",
+        "orig_cc": "CZ",
+        "new_cc": "PL",
+        "orig_km": 596.4,
+        "new_km": 435.8,
+        "delta_gs": 380.9,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "vegetation",
+          "utility_pole",
+          "guardrail",
+          "fence_wall",
+          "vegetation"
+        ]
+      },
+      {
+        "id": "1991397657674740",
+        "true_cc": "UZ",
+        "orig_cc": "TJ",
+        "new_cc": "UZ",
+        "orig_km": 372.7,
+        "new_km": 242.4,
+        "delta_gs": 355.5,
+        "n_cues": 6,
+        "cue_cats": [
+          "building_roof",
+          "vehicle",
+          "guardrail",
+          "utility_pole",
+          "soil_surface",
+          "fence_wall"
+        ]
+      },
+      {
+        "id": "569082887396712",
+        "true_cc": "CZ",
+        "orig_cc": "BE",
+        "new_cc": "DE",
+        "orig_km": 950.4,
+        "new_km": 783.5,
+        "delta_gs": 313.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "utility_pole",
+          "vehicle",
+          "guardrail",
+          "vegetation",
+          "text_sign"
+        ]
+      },
+      {
+        "id": "3097055373864857",
+        "true_cc": "IT",
+        "orig_cc": "GR",
+        "new_cc": "MK",
+        "orig_km": 1379.6,
+        "new_km": 1166.0,
+        "delta_gs": 305.3,
+        "n_cues": 4,
+        "cue_cats": [
+          "vegetation",
+          "fence_wall",
+          "soil_surface",
+          "utility_pole"
+        ]
+      },
+      {
+        "id": "318659329656319",
+        "true_cc": "FR",
+        "orig_cc": "CH",
+        "new_cc": "FR",
+        "orig_km": 116.5,
+        "new_km": 26.4,
+        "delta_gs": 287.9,
+        "n_cues": 6,
+        "cue_cats": [
+          "license_plate",
+          "vehicle",
+          "road_marking",
+          "fence_wall",
+          "streetlight",
+          "vegetation"
+        ]
+      },
+      {
+        "id": "198060348654256",
+        "true_cc": "LV",
+        "orig_cc": "FI",
+        "new_cc": "EE",
+        "orig_km": 454.2,
+        "new_km": 366.1,
+        "delta_gs": 224.2,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "building_roof",
+          "vegetation",
+          "road_marking",
+          "road_sign",
+          "fence_wall"
+        ]
+      },
+      {
+        "id": "347528660127593",
+        "true_cc": "ZM",
+        "orig_cc": "ZA",
+        "new_cc": "BW",
+        "orig_km": 1105.8,
+        "new_km": 1009.6,
+        "delta_gs": 158.7,
+        "n_cues": 6,
+        "cue_cats": [
+          "text_sign",
+          "road_sign",
+          "building_roof",
+          "fence_wall",
+          "utility_pole",
+          "soil_surface"
+        ]
+      },
+      {
+        "id": "1328020314238002",
+        "true_cc": "LT",
+        "orig_cc": "LV",
+        "new_cc": "LT",
+        "orig_km": 137.1,
+        "new_km": 93.1,
+        "delta_gs": 136.5,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "fence_wall",
+          "vegetation",
+          "guardrail",
+          "soil_surface",
+          "utility_pole"
+        ]
+      },
+      {
+        "id": "325081612284670",
+        "true_cc": "CY",
+        "orig_cc": "JO",
+        "new_cc": "IL",
+        "orig_km": 379.9,
+        "new_km": 338.9,
+        "delta_gs": 108.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "utility_pole",
+          "streetlight",
+          "fence_wall",
+          "road_marking",
+          "vegetation",
+          "license_plate"
+        ]
+      },
+      {
+        "id": "172227464814302",
+        "true_cc": "DK",
+        "orig_cc": "DK",
+        "new_cc": "SE",
+        "orig_km": 142.0,
+        "new_km": 107.3,
+        "delta_gs": 106.9,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "fence_wall",
+          "road_marking",
+          "text_sign",
+          "bollard",
+          "guardrail"
+        ]
+      },
+      {
+        "id": "750688472837804",
+        "true_cc": "NE",
+        "orig_cc": "BF",
+        "new_cc": "TG",
+        "orig_km": 471.2,
+        "new_km": 430.8,
+        "delta_gs": 100.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "utility_pole",
+          "text_sign",
+          "license_plate",
+          "streetlight",
+          "bollard"
+        ]
+      },
+      {
+        "id": "171062774898455",
+        "true_cc": "MU",
+        "orig_cc": "TH",
+        "new_cc": "ID",
+        "orig_km": 6021.3,
+        "new_km": 5248.7,
+        "delta_gs": 60.0,
+        "n_cues": 5,
+        "cue_cats": [
+          "utility_pole",
+          "bollard",
+          "vegetation",
+          "streetlight",
+          "vegetation"
+        ]
+      },
+      {
+        "id": "1556229401407832",
+        "true_cc": "ID",
+        "orig_cc": "MY",
+        "new_cc": "ID",
+        "orig_km": 4094.1,
+        "new_km": 3889.3,
+        "delta_gs": 47.3,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "text_sign",
+          "streetlight",
+          "license_plate",
+          "building_roof",
+          "vegetation"
+        ]
+      },
+      {
+        "id": "2652002441612120",
+        "true_cc": "TN",
+        "orig_cc": "TN",
+        "new_cc": "DZ",
+        "orig_km": 127.5,
+        "new_km": 119.7,
+        "delta_gs": 24.1,
+        "n_cues": 6,
+        "cue_cats": [
+          "text_sign",
+          "vehicle",
+          "road_marking",
+          "streetlight",
+          "utility_pole",
+          "fence_wall"
+        ]
+      },
+      {
+        "id": "175537637784328",
+        "true_cc": "MM",
+        "orig_cc": "ZW",
+        "new_cc": "ZM",
+        "orig_km": 8388.4,
+        "new_km": 8325.5,
+        "delta_gs": 0.8,
+        "n_cues": 6,
+        "cue_cats": [
+          "license_plate",
+          "fence_wall",
+          "vehicle",
+          "vegetation",
+          "soil_surface",
+          "guardrail"
+        ]
+      },
+      {
+        "id": "927367934743174",
+        "true_cc": "PF",
+        "orig_cc": "TH",
+        "new_cc": "MY",
+        "orig_km": 12276.7,
+        "new_km": 12230.3,
+        "delta_gs": 0.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "streetlight",
+          "fence_wall",
+          "building_roof",
+          "utility_pole",
+          "road_marking"
+        ]
+      },
+      {
+        "id": "519289270075941",
+        "true_cc": "BO",
+        "orig_cc": "UG",
+        "new_cc": "CD",
+        "orig_km": 10928.1,
+        "new_km": 10926.8,
+        "delta_gs": 0.0,
+        "n_cues": 5,
+        "cue_cats": [
+          "utility_pole",
+          "streetlight",
+          "building_roof",
+          "vegetation",
+          "utility_pole"
+        ]
+      },
+      {
+        "id": "533503794325577",
+        "true_cc": "TL",
+        "orig_cc": "PE",
+        "new_cc": "BO",
+        "orig_km": 16634.1,
+        "new_km": 16812.2,
+        "delta_gs": -0.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "building_roof",
+          "text_sign",
+          "road_sign",
+          "license_plate",
+          "soil_surface",
+          "streetlight"
+        ]
+      },
+      {
+        "id": "328329678794618",
+        "true_cc": "RU",
+        "orig_cc": "RU",
+        "new_cc": "GE",
+        "orig_km": 6943.0,
+        "new_km": 7057.9,
+        "delta_gs": -3.5,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "utility_pole",
+          "streetlight",
+          "fence_wall",
+          "bollard",
+          "soil_surface"
+        ]
+      },
+      {
+        "id": "1097004730777519",
+        "true_cc": "BE",
+        "orig_cc": "BE",
+        "new_cc": "FR",
+        "orig_km": 82.8,
+        "new_km": 92.5,
+        "delta_gs": -30.5,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "utility_pole",
+          "streetlight",
+          "guardrail",
+          "road_marking",
+          "license_plate"
+        ]
+      },
+      {
+        "id": "3467103966722725",
+        "true_cc": "BG",
+        "orig_cc": "AT",
+        "new_cc": "IT",
+        "orig_km": 814.9,
+        "new_km": 843.3,
+        "delta_gs": -54.7,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "vegetation",
+          "license_plate",
+          "vehicle",
+          "road_marking",
+          "guardrail"
+        ]
+      },
+      {
+        "id": "487308452585650",
+        "true_cc": "SI",
+        "orig_cc": "HU",
+        "new_cc": "BA",
+        "orig_km": 304.2,
+        "new_km": 348.7,
+        "delta_gs": -119.9,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "vehicle",
+          "fence_wall",
+          "guardrail",
+          "soil_surface",
+          "road_marking"
+        ]
+      },
+      {
+        "id": "311290003802899",
+        "true_cc": "LS",
+        "orig_cc": "LS",
+        "new_cc": "ZA",
+        "orig_km": 67.8,
+        "new_km": 106.2,
+        "delta_gs": -121.6,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "road_marking",
+          "curb_sidewalk",
+          "building_roof",
+          "bollard",
+          "soil_surface"
+        ]
+      },
+      {
+        "id": "277354577246000",
+        "true_cc": "UY",
+        "orig_cc": "CO",
+        "new_cc": "SV",
+        "orig_km": 4833.9,
+        "new_km": 6280.9,
+        "delta_gs": -121.7,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "text_sign",
+          "guardrail",
+          "bollard",
+          "fence_wall",
+          "building_roof"
+        ]
+      },
+      {
+        "id": "3272290529541165",
+        "true_cc": "DE",
+        "orig_cc": "AT",
+        "new_cc": "CH",
+        "orig_km": 196.3,
+        "new_km": 249.2,
+        "delta_gs": -152.8,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "vegetation",
+          "text_sign",
+          "bollard",
+          "road_marking",
+          "road_sign"
+        ]
+      },
+      {
+        "id": "933872457185235",
+        "true_cc": "CL",
+        "orig_cc": "AR",
+        "new_cc": "CL",
+        "orig_km": 1629.2,
+        "new_km": 1850.4,
+        "delta_gs": -231.2,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "road_sign",
+          "text_sign",
+          "soil_surface",
+          "building_roof",
+          "road_marking"
+        ]
+      },
+      {
+        "id": "2980820138822330",
+        "true_cc": "SK",
+        "orig_cc": "AT",
+        "new_cc": "DE",
+        "orig_km": 331.1,
+        "new_km": 443.5,
+        "delta_gs": -290.6,
+        "n_cues": 5,
+        "cue_cats": [
+          "vegetation",
+          "utility_pole",
+          "fence_wall",
+          "utility_pole",
+          "vegetation"
+        ]
+      },
+      {
+        "id": "1688627588004737",
+        "true_cc": "VN",
+        "orig_cc": "VN",
+        "new_cc": "LA",
+        "orig_km": 325.3,
+        "new_km": 438.3,
+        "delta_gs": -293.1,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "utility_pole",
+          "text_sign",
+          "vegetation",
+          "guardrail",
+          "soil_surface"
+        ]
+      },
+      {
+        "id": "676444580628680",
+        "true_cc": "PH",
+        "orig_cc": "TH",
+        "new_cc": "BD",
+        "orig_km": 3051.0,
+        "new_km": 3995.4,
+        "delta_gs": -303.6,
+        "n_cues": 1,
+        "cue_cats": [
+          "vegetation"
+        ]
+      },
+      {
+        "id": "495204901603170",
+        "true_cc": "AT",
+        "orig_cc": "CH",
+        "new_cc": "DE",
+        "orig_km": 585.9,
+        "new_km": 736.2,
+        "delta_gs": -323.4,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "vegetation",
+          "building_roof",
+          "road_marking",
+          "soil_surface",
+          "vehicle"
+        ]
+      },
+      {
+        "id": "510275443509164",
+        "true_cc": "ET",
+        "orig_cc": "KE",
+        "new_cc": "TZ",
+        "orig_km": 764.0,
+        "new_km": 969.6,
+        "delta_gs": -385.6,
+        "n_cues": 5,
+        "cue_cats": [
+          "vegetation",
+          "utility_pole",
+          "soil_surface",
+          "curb_sidewalk",
+          "fence_wall"
+        ]
+      },
+      {
+        "id": "749099015774308",
+        "true_cc": "CN",
+        "orig_cc": "CN",
+        "new_cc": "CN",
+        "orig_km": 208.5,
+        "new_km": 357.4,
+        "delta_gs": -412.9,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "streetlight",
+          "utility_pole",
+          "building_roof",
+          "fence_wall",
+          "curb_sidewalk"
+        ]
+      },
+      {
+        "id": "4864977756870137",
+        "true_cc": "CI",
+        "orig_cc": "TG",
+        "new_cc": "NG",
+        "orig_km": 645.9,
+        "new_km": 852.9,
+        "delta_gs": -420.2,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "bollard",
+          "vehicle",
+          "license_plate",
+          "utility_pole",
+          "streetlight"
+        ]
+      },
+      {
+        "id": "1237364067054259",
+        "true_cc": "IN",
+        "orig_cc": "IN",
+        "new_cc": "PK",
+        "orig_km": 602.1,
+        "new_km": 806.8,
+        "delta_gs": -428.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "streetlight",
+          "vegetation",
+          "fence_wall",
+          "utility_pole",
+          "road_marking"
+        ]
+      },
+      {
+        "id": "747899222760483",
+        "true_cc": "ZM",
+        "orig_cc": "ZM",
+        "new_cc": "ZW",
+        "orig_km": 604.7,
+        "new_km": 816.5,
+        "delta_gs": -441.1,
+        "n_cues": 6,
+        "cue_cats": [
+          "road_sign",
+          "fence_wall",
+          "utility_pole",
+          "text_sign",
+          "road_marking",
+          "streetlight"
+        ]
+      },
+      {
+        "id": "566175714369547",
+        "true_cc": "BF",
+        "orig_cc": "BF",
+        "new_cc": "ML",
+        "orig_km": 325.9,
+        "new_km": 513.7,
+        "delta_gs": -475.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "text_sign",
+          "fence_wall",
+          "streetlight",
+          "guardrail",
+          "vehicle",
+          "utility_pole"
+        ]
+      },
+      {
+        "id": "2186741864799534",
+        "true_cc": "LV",
+        "orig_cc": "LV",
+        "new_cc": "EE",
+        "orig_km": 241.0,
+        "new_km": 434.8,
+        "delta_gs": -518.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "building_roof",
+          "soil_surface",
+          "fence_wall",
+          "road_marking",
+          "fence_wall"
+        ]
+      },
+      {
+        "id": "477278183501335",
+        "true_cc": "EC",
+        "orig_cc": "SV",
+        "new_cc": "MX",
+        "orig_km": 1672.7,
+        "new_km": 2295.0,
+        "delta_gs": -555.9,
+        "n_cues": 4,
+        "cue_cats": [
+          "guardrail",
+          "fence_wall",
+          "vehicle",
+          "fence_wall"
+        ]
+      },
+      {
+        "id": "572653900372640",
+        "true_cc": "LB",
+        "orig_cc": "IL",
+        "new_cc": "TR",
+        "orig_km": 142.0,
+        "new_km": 344.0,
+        "delta_gs": -575.3,
+        "n_cues": 6,
+        "cue_cats": [
+          "utility_pole",
+          "fence_wall",
+          "road_marking",
+          "vegetation",
+          "bollard",
+          "streetlight"
+        ]
+      },
+      {
+        "id": "1723056917880958",
+        "true_cc": "KZ",
+        "orig_cc": "KZ",
+        "new_cc": "RU",
+        "orig_km": 92.1,
+        "new_km": 306.9,
+        "delta_gs": -629.8,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "bollard",
+          "building_roof",
+          "guardrail",
+          "license_plate",
+          "utility_pole"
+        ]
+      },
+      {
+        "id": "643822243517102",
+        "true_cc": "US",
+        "orig_cc": "US",
+        "new_cc": "CA",
+        "orig_km": 179.5,
+        "new_km": 514.6,
+        "delta_gs": -891.5,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "streetlight",
+          "vehicle",
+          "utility_pole",
+          "building_roof",
+          "vegetation"
+        ]
+      },
+      {
+        "id": "905449716698438",
+        "true_cc": "LK",
+        "orig_cc": "LK",
+        "new_cc": "IN",
+        "orig_km": 89.8,
+        "new_km": 406.1,
+        "delta_gs": -899.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "license_plate",
+          "fence_wall",
+          "vegetation",
+          "road_marking",
+          "streetlight",
+          "guardrail"
+        ]
+      },
+      {
+        "id": "533445918034716",
+        "true_cc": "IQ",
+        "orig_cc": "IQ",
+        "new_cc": "SA",
+        "orig_km": 368.7,
+        "new_km": 862.7,
+        "delta_gs": -1100.6,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "text_sign",
+          "vehicle",
+          "fence_wall",
+          "streetlight",
+          "road_marking"
+        ]
+      },
+      {
+        "id": "183066797026123",
+        "true_cc": "CN",
+        "orig_cc": "CN",
+        "new_cc": "TJ",
+        "orig_km": 1799.9,
+        "new_km": 4187.8,
+        "delta_gs": -1194.9,
+        "n_cues": 6,
+        "cue_cats": [
+          "guardrail",
+          "fence_wall",
+          "utility_pole",
+          "license_plate",
+          "streetlight",
+          "road_sign"
+        ]
+      },
+      {
+        "id": "259669532567430",
+        "true_cc": "SN",
+        "orig_cc": "SN",
+        "new_cc": "BF",
+        "orig_km": 149.5,
+        "new_km": 1286.3,
+        "delta_gs": -2411.3,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "text_sign",
+          "utility_pole",
+          "streetlight",
+          "building_roof",
+          "soil_surface"
+        ]
+      },
+      {
+        "id": "911041443008277",
+        "true_cc": "GT",
+        "orig_cc": "MX",
+        "new_cc": "TH",
+        "orig_km": 427.5,
+        "new_km": 16215.8,
+        "delta_gs": -3754.9,
+        "n_cues": 6,
+        "cue_cats": [
+          "text_sign",
+          "fence_wall",
+          "road_marking",
+          "license_plate",
+          "utility_pole",
+          "streetlight"
+        ]
+      },
+      {
+        "id": "508251003689727",
+        "true_cc": "TZ",
+        "orig_cc": "TZ",
+        "new_cc": "NG",
+        "orig_km": 25.0,
+        "new_km": 3828.9,
+        "delta_gs": -4532.4,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "utility_pole",
+          "building_roof",
+          "license_plate",
+          "fence_wall",
+          "streetlight"
+        ]
+      }
+    ],
+    "flips_naive_b3": [
+      {
+        "id": "579405943374150",
+        "true_cc": "NP",
+        "orig_cc": "LA",
+        "new_cc": "NP",
+        "orig_km": 2063.0,
+        "new_km": 12.1,
+        "delta_gs": 3704.1,
+        "n_cues": 5,
+        "cue_cats": [
+          "license_plate",
+          "vehicle",
+          "streetlight",
+          "vegetation",
+          "road_marking"
+        ],
+        "cue_log_orig": -3.528,
+        "cue_log_new": -0.4
+      },
+      {
+        "id": "755693628426129",
+        "true_cc": "CO",
+        "orig_cc": "GT",
+        "new_cc": "CO",
+        "orig_km": 2046.9,
+        "new_km": 139.5,
+        "delta_gs": 3285.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "vehicle",
+          "fence_wall",
+          "road_marking",
+          "soil_surface",
+          "curb_sidewalk"
+        ],
+        "cue_log_orig": -3.258,
+        "cue_log_new": -0.681
+      },
+      {
+        "id": "303869381273353",
+        "true_cc": "RO",
+        "orig_cc": "FR",
+        "new_cc": "HR",
+        "orig_km": 1311.3,
+        "new_km": 496.5,
+        "delta_gs": 1508.2,
+        "n_cues": 6,
+        "cue_cats": [
+          "building_roof",
+          "vegetation",
+          "vehicle",
+          "road_marking",
+          "fence_wall",
+          "streetlight"
+        ],
+        "cue_log_orig": -3.605,
+        "cue_log_new": -0.756
+      },
+      {
+        "id": "1100496114235326",
+        "true_cc": "MG",
+        "orig_cc": "ZM",
+        "new_cc": "MZ",
+        "orig_km": 1862.4,
+        "new_km": 1017.0,
+        "delta_gs": 1094.0,
+        "n_cues": 3,
+        "cue_cats": [
+          "road_marking",
+          "fence_wall",
+          "soil_surface"
+        ],
+        "cue_log_orig": -2.605,
+        "cue_log_new": -0.124
+      },
+      {
+        "id": "576066920031684",
+        "true_cc": "VN",
+        "orig_cc": "CN",
+        "new_cc": "VN",
+        "orig_km": 574.6,
+        "new_km": 162.5,
+        "delta_gs": 1082.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "bollard",
+          "fence_wall",
+          "guardrail",
+          "utility_pole",
+          "road_marking"
+        ],
+        "cue_log_orig": -3.269,
+        "cue_log_new": -0.277
+      },
+      {
+        "id": "274528671049929",
+        "true_cc": "DZ",
+        "orig_cc": "CY",
+        "new_cc": "GR",
+        "orig_km": 2591.1,
+        "new_km": 1513.4,
+        "delta_gs": 932.8,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "license_plate",
+          "text_sign",
+          "road_sign",
+          "streetlight",
+          "utility_pole"
+        ],
+        "cue_log_orig": -3.06,
+        "cue_log_new": -1.121
+      },
+      {
+        "id": "213296637010803",
+        "true_cc": "AT",
+        "orig_cc": "CH",
+        "new_cc": "AT",
+        "orig_km": 480.3,
+        "new_km": 152.9,
+        "delta_gs": 888.9,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "streetlight",
+          "fence_wall",
+          "road_marking",
+          "building_roof",
+          "utility_pole"
+        ],
+        "cue_log_orig": -3.492,
+        "cue_log_new": -0.465
+      },
+      {
+        "id": "1161490724351743",
+        "true_cc": "NL",
+        "orig_cc": "DK",
+        "new_cc": "NL",
+        "orig_km": 386.1,
+        "new_km": 92.7,
+        "delta_gs": 838.5,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "road_marking",
+          "road_sign",
+          "text_sign",
+          "building_roof",
+          "curb_sidewalk"
+        ],
+        "cue_log_orig": -2.221,
+        "cue_log_new": -0.928
+      },
+      {
+        "id": "876589856253587",
+        "true_cc": "PL",
+        "orig_cc": "CZ",
+        "new_cc": "PL",
+        "orig_km": 561.3,
+        "new_km": 247.1,
+        "delta_gs": 804.4,
+        "n_cues": 6,
+        "cue_cats": [
+          "soil_surface",
+          "streetlight",
+          "vegetation",
+          "building_roof",
+          "utility_pole",
+          "guardrail"
+        ],
+        "cue_log_orig": -2.549,
+        "cue_log_new": -1.537
+      },
+      {
+        "id": "4041068065958845",
+        "true_cc": "IT",
+        "orig_cc": "ES",
+        "new_cc": "IT",
+        "orig_km": 1276.5,
+        "new_km": 826.5,
+        "delta_gs": 748.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "license_plate",
+          "guardrail",
+          "vegetation",
+          "utility_pole",
+          "road_sign"
+        ],
+        "cue_log_orig": -2.092,
+        "cue_log_new": -0.824
+      },
+      {
+        "id": "496145641732633",
+        "true_cc": "BY",
+        "orig_cc": "LV",
+        "new_cc": "BY",
+        "orig_km": 389.1,
+        "new_km": 161.1,
+        "delta_gs": 635.7,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "vegetation",
+          "road_marking",
+          "building_roof",
+          "vegetation",
+          "fence_wall"
+        ],
+        "cue_log_orig": -3.601,
+        "cue_log_new": -0.997
+      },
+      {
+        "id": "360873282297562",
+        "true_cc": "IR",
+        "orig_cc": "UZ",
+        "new_cc": "IR",
+        "orig_km": 1541.6,
+        "new_km": 1193.3,
+        "delta_gs": 467.8,
+        "n_cues": 6,
+        "cue_cats": [
+          "text_sign",
+          "streetlight",
+          "license_plate",
+          "building_roof",
+          "utility_pole",
+          "road_marking"
+        ],
+        "cue_log_orig": -2.702,
+        "cue_log_new": -0.611
+      },
+      {
+        "id": "588726648688890",
+        "true_cc": "PK",
+        "orig_cc": "PK",
+        "new_cc": "PK",
+        "orig_km": 539.3,
+        "new_km": 361.7,
+        "delta_gs": 440.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "guardrail",
+          "road_sign",
+          "vegetation",
+          "soil_surface",
+          "text_sign"
+        ],
+        "cue_log_orig": 0.0,
+        "cue_log_new": 0.0
+      },
+      {
+        "id": "579383856327331",
+        "true_cc": "KG",
+        "orig_cc": "TJ",
+        "new_cc": "UZ",
+        "orig_km": 897.6,
+        "new_km": 682.1,
+        "delta_gs": 425.6,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "road_marking",
+          "guardrail",
+          "vegetation",
+          "curb_sidewalk",
+          "soil_surface"
+        ],
+        "cue_log_orig": -3.519,
+        "cue_log_new": -1.053
+      },
+      {
+        "id": "573833786914579",
+        "true_cc": "AR",
+        "orig_cc": "UY",
+        "new_cc": "AR",
+        "orig_km": 183.4,
+        "new_km": 50.5,
+        "delta_gs": 411.8,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "building_roof",
+          "utility_pole",
+          "license_plate",
+          "fence_wall",
+          "guardrail"
+        ],
+        "cue_log_orig": -3.31,
+        "cue_log_new": -1.044
+      },
+      {
+        "id": "499852017882879",
+        "true_cc": "PL",
+        "orig_cc": "CZ",
+        "new_cc": "PL",
+        "orig_km": 596.4,
+        "new_km": 435.8,
+        "delta_gs": 380.9,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "vegetation",
+          "utility_pole",
+          "guardrail",
+          "fence_wall",
+          "vegetation"
+        ],
+        "cue_log_orig": -2.801,
+        "cue_log_new": -1.273
+      },
+      {
+        "id": "1991397657674740",
+        "true_cc": "UZ",
+        "orig_cc": "TJ",
+        "new_cc": "UZ",
+        "orig_km": 372.7,
+        "new_km": 242.4,
+        "delta_gs": 355.5,
+        "n_cues": 6,
+        "cue_cats": [
+          "building_roof",
+          "vehicle",
+          "guardrail",
+          "utility_pole",
+          "soil_surface",
+          "fence_wall"
+        ],
+        "cue_log_orig": -2.586,
+        "cue_log_new": -0.774
+      },
+      {
+        "id": "569082887396712",
+        "true_cc": "CZ",
+        "orig_cc": "BE",
+        "new_cc": "DE",
+        "orig_km": 950.4,
+        "new_km": 783.5,
+        "delta_gs": 313.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "utility_pole",
+          "vehicle",
+          "guardrail",
+          "vegetation",
+          "text_sign"
+        ],
+        "cue_log_orig": -2.458,
+        "cue_log_new": -1.236
+      },
+      {
+        "id": "318659329656319",
+        "true_cc": "FR",
+        "orig_cc": "CH",
+        "new_cc": "FR",
+        "orig_km": 116.5,
+        "new_km": 26.4,
+        "delta_gs": 287.9,
+        "n_cues": 6,
+        "cue_cats": [
+          "license_plate",
+          "vehicle",
+          "road_marking",
+          "fence_wall",
+          "streetlight",
+          "vegetation"
+        ],
+        "cue_log_orig": -3.516,
+        "cue_log_new": -0.965
+      },
+      {
+        "id": "662729955334066",
+        "true_cc": "NP",
+        "orig_cc": "NP",
+        "new_cc": "IN",
+        "orig_km": 452.6,
+        "new_km": 359.9,
+        "delta_gs": 236.8,
+        "n_cues": 6,
+        "cue_cats": [
+          "utility_pole",
+          "vegetation",
+          "building_roof",
+          "text_sign",
+          "streetlight",
+          "bollard"
+        ],
+        "cue_log_orig": -1.813,
+        "cue_log_new": -0.767
+      },
+      {
+        "id": "198060348654256",
+        "true_cc": "LV",
+        "orig_cc": "FI",
+        "new_cc": "EE",
+        "orig_km": 454.2,
+        "new_km": 366.1,
+        "delta_gs": 224.2,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "building_roof",
+          "vegetation",
+          "road_marking",
+          "road_sign",
+          "fence_wall"
+        ],
+        "cue_log_orig": -1.992,
+        "cue_log_new": -1.438
+      },
+      {
+        "id": "531033978281714",
+        "true_cc": "AR",
+        "orig_cc": "PY",
+        "new_cc": "AR",
+        "orig_km": 486.4,
+        "new_km": 417.5,
+        "delta_gs": 170.5,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "vehicle",
+          "text_sign",
+          "fence_wall",
+          "license_plate",
+          "road_marking"
+        ],
+        "cue_log_orig": -3.81,
+        "cue_log_new": -1.982
+      },
+      {
+        "id": "1328020314238002",
+        "true_cc": "LT",
+        "orig_cc": "LV",
+        "new_cc": "LT",
+        "orig_km": 137.1,
+        "new_km": 93.1,
+        "delta_gs": 136.5,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "fence_wall",
+          "vegetation",
+          "guardrail",
+          "soil_surface",
+          "utility_pole"
+        ],
+        "cue_log_orig": -3.345,
+        "cue_log_new": -1.844
+      },
+      {
+        "id": "325081612284670",
+        "true_cc": "CY",
+        "orig_cc": "JO",
+        "new_cc": "IL",
+        "orig_km": 379.9,
+        "new_km": 338.9,
+        "delta_gs": 108.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "utility_pole",
+          "streetlight",
+          "fence_wall",
+          "road_marking",
+          "vegetation",
+          "license_plate"
+        ],
+        "cue_log_orig": -4.136,
+        "cue_log_new": -1.884
+      },
+      {
+        "id": "172227464814302",
+        "true_cc": "DK",
+        "orig_cc": "DK",
+        "new_cc": "SE",
+        "orig_km": 142.0,
+        "new_km": 107.3,
+        "delta_gs": 106.9,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "fence_wall",
+          "road_marking",
+          "text_sign",
+          "bollard",
+          "guardrail"
+        ],
+        "cue_log_orig": -3.519,
+        "cue_log_new": -0.583
+      },
+      {
+        "id": "1143793709470627",
+        "true_cc": "DO",
+        "orig_cc": "SV",
+        "new_cc": "NI",
+        "orig_km": 1977.2,
+        "new_km": 1865.0,
+        "delta_gs": 103.8,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "text_sign",
+          "streetlight",
+          "building_roof",
+          "curb_sidewalk",
+          "bollard"
+        ],
+        "cue_log_orig": -3.381,
+        "cue_log_new": -1.674
+      },
+      {
+        "id": "1385956161785095",
+        "true_cc": "MX",
+        "orig_cc": "EC",
+        "new_cc": "CO",
+        "orig_km": 2251.8,
+        "new_km": 2139.9,
+        "delta_gs": 86.1,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "vehicle",
+          "fence_wall",
+          "bollard",
+          "utility_pole",
+          "license_plate"
+        ],
+        "cue_log_orig": -1.868,
+        "cue_log_new": -0.508
+      },
+      {
+        "id": "171062774898455",
+        "true_cc": "MU",
+        "orig_cc": "TH",
+        "new_cc": "ID",
+        "orig_km": 6021.3,
+        "new_km": 5248.7,
+        "delta_gs": 60.0,
+        "n_cues": 5,
+        "cue_cats": [
+          "utility_pole",
+          "bollard",
+          "vegetation",
+          "streetlight",
+          "vegetation"
+        ],
+        "cue_log_orig": -3.811,
+        "cue_log_new": -0.324
+      },
+      {
+        "id": "1556229401407832",
+        "true_cc": "ID",
+        "orig_cc": "MY",
+        "new_cc": "ID",
+        "orig_km": 4094.1,
+        "new_km": 3889.3,
+        "delta_gs": 47.3,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "text_sign",
+          "streetlight",
+          "license_plate",
+          "building_roof",
+          "vegetation"
+        ],
+        "cue_log_orig": -3.33,
+        "cue_log_new": -1.119
+      },
+      {
+        "id": "2652002441612120",
+        "true_cc": "TN",
+        "orig_cc": "TN",
+        "new_cc": "DZ",
+        "orig_km": 127.5,
+        "new_km": 119.7,
+        "delta_gs": 24.1,
+        "n_cues": 6,
+        "cue_cats": [
+          "text_sign",
+          "vehicle",
+          "road_marking",
+          "streetlight",
+          "utility_pole",
+          "fence_wall"
+        ],
+        "cue_log_orig": -2.267,
+        "cue_log_new": -1.45
+      },
+      {
+        "id": "569083637394606",
+        "true_cc": "KI",
+        "orig_cc": "BS",
+        "new_cc": "US",
+        "orig_km": 8828.8,
+        "new_km": 8508.1,
+        "delta_gs": 3.2,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "license_plate",
+          "utility_pole",
+          "fence_wall",
+          "building_roof",
+          "road_marking"
+        ],
+        "cue_log_orig": -3.398,
+        "cue_log_new": -1.192
+      },
+      {
+        "id": "175537637784328",
+        "true_cc": "MM",
+        "orig_cc": "ZW",
+        "new_cc": "ZM",
+        "orig_km": 8388.4,
+        "new_km": 8325.5,
+        "delta_gs": 0.8,
+        "n_cues": 6,
+        "cue_cats": [
+          "license_plate",
+          "fence_wall",
+          "vehicle",
+          "vegetation",
+          "soil_surface",
+          "guardrail"
+        ],
+        "cue_log_orig": -3.534,
+        "cue_log_new": -1.55
+      },
+      {
+        "id": "927367934743174",
+        "true_cc": "PF",
+        "orig_cc": "TH",
+        "new_cc": "MY",
+        "orig_km": 12276.7,
+        "new_km": 12230.3,
+        "delta_gs": 0.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "streetlight",
+          "fence_wall",
+          "building_roof",
+          "utility_pole",
+          "road_marking"
+        ],
+        "cue_log_orig": -3.61,
+        "cue_log_new": -0.756
+      },
+      {
+        "id": "519289270075941",
+        "true_cc": "BO",
+        "orig_cc": "UG",
+        "new_cc": "CD",
+        "orig_km": 10928.1,
+        "new_km": 10926.8,
+        "delta_gs": 0.0,
+        "n_cues": 5,
+        "cue_cats": [
+          "utility_pole",
+          "streetlight",
+          "building_roof",
+          "vegetation",
+          "utility_pole"
+        ],
+        "cue_log_orig": -2.729,
+        "cue_log_new": -0.489
+      },
+      {
+        "id": "533503794325577",
+        "true_cc": "TL",
+        "orig_cc": "PE",
+        "new_cc": "BO",
+        "orig_km": 16634.1,
+        "new_km": 16812.2,
+        "delta_gs": -0.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "building_roof",
+          "text_sign",
+          "road_sign",
+          "license_plate",
+          "soil_surface",
+          "streetlight"
+        ],
+        "cue_log_orig": -3.281,
+        "cue_log_new": -0.064
+      },
+      {
+        "id": "161238209203592",
+        "true_cc": "PY",
+        "orig_cc": "RW",
+        "new_cc": "UG",
+        "orig_km": 9583.3,
+        "new_km": 9626.2,
+        "delta_gs": -0.2,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "fence_wall",
+          "streetlight",
+          "vegetation",
+          "building_roof",
+          "road_marking"
+        ],
+        "cue_log_orig": -4.967,
+        "cue_log_new": -0.744
+      },
+      {
+        "id": "781622009175228",
+        "true_cc": "TZ",
+        "orig_cc": "SZ",
+        "new_cc": "MZ",
+        "orig_km": 2037.7,
+        "new_km": 2040.5,
+        "delta_gs": -2.4,
+        "n_cues": 6,
+        "cue_cats": [
+          "guardrail",
+          "fence_wall",
+          "soil_surface",
+          "road_marking",
+          "bollard",
+          "streetlight"
+        ],
+        "cue_log_orig": -3.674,
+        "cue_log_new": -1.014
+      },
+      {
+        "id": "159670792680757",
+        "true_cc": "SS",
+        "orig_cc": "BF",
+        "new_cc": "ML",
+        "orig_km": 4025.5,
+        "new_km": 4115.1,
+        "delta_gs": -19.7,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "vehicle",
+          "vegetation",
+          "guardrail",
+          "road_marking",
+          "soil_surface"
+        ],
+        "cue_log_orig": -1.958,
+        "cue_log_new": -0.891
+      },
+      {
+        "id": "1097004730777519",
+        "true_cc": "BE",
+        "orig_cc": "BE",
+        "new_cc": "FR",
+        "orig_km": 82.8,
+        "new_km": 92.5,
+        "delta_gs": -30.5,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "utility_pole",
+          "streetlight",
+          "guardrail",
+          "road_marking",
+          "license_plate"
+        ],
+        "cue_log_orig": -3.208,
+        "cue_log_new": -0.541
+      },
+      {
+        "id": "3467103966722725",
+        "true_cc": "BG",
+        "orig_cc": "AT",
+        "new_cc": "IT",
+        "orig_km": 814.9,
+        "new_km": 843.3,
+        "delta_gs": -54.7,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "vegetation",
+          "license_plate",
+          "vehicle",
+          "road_marking",
+          "guardrail"
+        ],
+        "cue_log_orig": -3.195,
+        "cue_log_new": -0.767
+      },
+      {
+        "id": "510275443509164",
+        "true_cc": "ET",
+        "orig_cc": "KE",
+        "new_cc": "UG",
+        "orig_km": 764.0,
+        "new_km": 800.1,
+        "delta_gs": -71.5,
+        "n_cues": 5,
+        "cue_cats": [
+          "vegetation",
+          "utility_pole",
+          "soil_surface",
+          "curb_sidewalk",
+          "fence_wall"
+        ],
+        "cue_log_orig": -3.332,
+        "cue_log_new": -1.373
+      },
+      {
+        "id": "311290003802899",
+        "true_cc": "LS",
+        "orig_cc": "LS",
+        "new_cc": "ZA",
+        "orig_km": 67.8,
+        "new_km": 106.2,
+        "delta_gs": -121.6,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "road_marking",
+          "curb_sidewalk",
+          "building_roof",
+          "bollard",
+          "soil_surface"
+        ],
+        "cue_log_orig": -2.477,
+        "cue_log_new": -0.107
+      },
+      {
+        "id": "3272290529541165",
+        "true_cc": "DE",
+        "orig_cc": "AT",
+        "new_cc": "CH",
+        "orig_km": 196.3,
+        "new_km": 249.2,
+        "delta_gs": -152.8,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "vegetation",
+          "text_sign",
+          "bollard",
+          "road_marking",
+          "road_sign"
+        ],
+        "cue_log_orig": -2.717,
+        "cue_log_new": -1.142
+      },
+      {
+        "id": "520719375602750",
+        "true_cc": "FR",
+        "orig_cc": "SK",
+        "new_cc": "HU",
+        "orig_km": 941.0,
+        "new_km": 1031.4,
+        "delta_gs": -156.4,
+        "n_cues": 3,
+        "cue_cats": [
+          "utility_pole",
+          "vegetation",
+          "utility_pole"
+        ],
+        "cue_log_orig": -1.633,
+        "cue_log_new": -0.893
+      },
+      {
+        "id": "667013765139286",
+        "true_cc": "TR",
+        "orig_cc": "AM",
+        "new_cc": "AZ",
+        "orig_km": 406.8,
+        "new_km": 491.7,
+        "delta_gs": -210.3,
+        "n_cues": 6,
+        "cue_cats": [
+          "license_plate",
+          "building_roof",
+          "utility_pole",
+          "text_sign",
+          "streetlight",
+          "fence_wall"
+        ],
+        "cue_log_orig": -3.635,
+        "cue_log_new": -2.364
+      },
+      {
+        "id": "432213884973411",
+        "true_cc": "TG",
+        "orig_cc": "TG",
+        "new_cc": "GH",
+        "orig_km": 62.5,
+        "new_km": 136.1,
+        "delta_gs": -230.8,
+        "n_cues": 6,
+        "cue_cats": [
+          "road_marking",
+          "fence_wall",
+          "vegetation",
+          "utility_pole",
+          "fence_wall",
+          "utility_pole"
+        ],
+        "cue_log_orig": -2.519,
+        "cue_log_new": -1.081
+      },
+      {
+        "id": "2980820138822330",
+        "true_cc": "SK",
+        "orig_cc": "AT",
+        "new_cc": "DE",
+        "orig_km": 331.1,
+        "new_km": 443.5,
+        "delta_gs": -290.6,
+        "n_cues": 5,
+        "cue_cats": [
+          "vegetation",
+          "utility_pole",
+          "fence_wall",
+          "utility_pole",
+          "vegetation"
+        ],
+        "cue_log_orig": -2.916,
+        "cue_log_new": -0.388
+      },
+      {
+        "id": "1688627588004737",
+        "true_cc": "VN",
+        "orig_cc": "VN",
+        "new_cc": "LA",
+        "orig_km": 325.3,
+        "new_km": 438.3,
+        "delta_gs": -293.1,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "utility_pole",
+          "text_sign",
+          "vegetation",
+          "guardrail",
+          "soil_surface"
+        ],
+        "cue_log_orig": -3.175,
+        "cue_log_new": -0.329
+      },
+      {
+        "id": "676444580628680",
+        "true_cc": "PH",
+        "orig_cc": "TH",
+        "new_cc": "BD",
+        "orig_km": 3051.0,
+        "new_km": 3995.4,
+        "delta_gs": -303.6,
+        "n_cues": 1,
+        "cue_cats": [
+          "vegetation"
+        ],
+        "cue_log_orig": -5.024,
+        "cue_log_new": -0.133
+      },
+      {
+        "id": "495204901603170",
+        "true_cc": "AT",
+        "orig_cc": "CH",
+        "new_cc": "DE",
+        "orig_km": 585.9,
+        "new_km": 736.2,
+        "delta_gs": -323.4,
+        "n_cues": 6,
+        "cue_cats": [
+          "fence_wall",
+          "vegetation",
+          "building_roof",
+          "road_marking",
+          "soil_surface",
+          "vehicle"
+        ],
+        "cue_log_orig": -3.255,
+        "cue_log_new": -0.595
+      },
+      {
+        "id": "1417791601918615",
+        "true_cc": "PW",
+        "orig_cc": "SB",
+        "new_cc": "VU",
+        "orig_km": 3245.1,
+        "new_km": 4530.6,
+        "delta_gs": -328.3,
+        "n_cues": 2,
+        "cue_cats": [
+          "fence_wall",
+          "guardrail"
+        ],
+        "cue_log_orig": -2.604,
+        "cue_log_new": -1.284
+      },
+      {
+        "id": "749099015774308",
+        "true_cc": "CN",
+        "orig_cc": "CN",
+        "new_cc": "CN",
+        "orig_km": 208.5,
+        "new_km": 357.4,
+        "delta_gs": -412.9,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "streetlight",
+          "utility_pole",
+          "building_roof",
+          "fence_wall",
+          "curb_sidewalk"
+        ],
+        "cue_log_orig": -0.105,
+        "cue_log_new": -0.105
+      },
+      {
+        "id": "4864977756870137",
+        "true_cc": "CI",
+        "orig_cc": "TG",
+        "new_cc": "NG",
+        "orig_km": 645.9,
+        "new_km": 852.9,
+        "delta_gs": -420.2,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "bollard",
+          "vehicle",
+          "license_plate",
+          "utility_pole",
+          "streetlight"
+        ],
+        "cue_log_orig": -3.927,
+        "cue_log_new": -1.363
+      },
+      {
+        "id": "1237364067054259",
+        "true_cc": "IN",
+        "orig_cc": "IN",
+        "new_cc": "PK",
+        "orig_km": 602.1,
+        "new_km": 806.8,
+        "delta_gs": -428.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "streetlight",
+          "vegetation",
+          "fence_wall",
+          "utility_pole",
+          "road_marking"
+        ],
+        "cue_log_orig": -1.554,
+        "cue_log_new": -1.192
+      },
+      {
+        "id": "566175714369547",
+        "true_cc": "BF",
+        "orig_cc": "BF",
+        "new_cc": "ML",
+        "orig_km": 325.9,
+        "new_km": 513.7,
+        "delta_gs": -475.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "text_sign",
+          "fence_wall",
+          "streetlight",
+          "guardrail",
+          "vehicle",
+          "utility_pole"
+        ],
+        "cue_log_orig": -3.544,
+        "cue_log_new": -1.41
+      },
+      {
+        "id": "2186741864799534",
+        "true_cc": "LV",
+        "orig_cc": "LV",
+        "new_cc": "EE",
+        "orig_km": 241.0,
+        "new_km": 434.8,
+        "delta_gs": -518.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "building_roof",
+          "soil_surface",
+          "fence_wall",
+          "road_marking",
+          "fence_wall"
+        ],
+        "cue_log_orig": -3.766,
+        "cue_log_new": -1.316
+      },
+      {
+        "id": "477278183501335",
+        "true_cc": "EC",
+        "orig_cc": "SV",
+        "new_cc": "MX",
+        "orig_km": 1672.7,
+        "new_km": 2295.0,
+        "delta_gs": -555.9,
+        "n_cues": 4,
+        "cue_cats": [
+          "guardrail",
+          "fence_wall",
+          "vehicle",
+          "fence_wall"
+        ],
+        "cue_log_orig": -3.256,
+        "cue_log_new": -0.138
+      },
+      {
+        "id": "572653900372640",
+        "true_cc": "LB",
+        "orig_cc": "IL",
+        "new_cc": "TR",
+        "orig_km": 142.0,
+        "new_km": 344.0,
+        "delta_gs": -575.3,
+        "n_cues": 6,
+        "cue_cats": [
+          "utility_pole",
+          "fence_wall",
+          "road_marking",
+          "vegetation",
+          "bollard",
+          "streetlight"
+        ],
+        "cue_log_orig": -3.248,
+        "cue_log_new": -1.016
+      },
+      {
+        "id": "781663625884296",
+        "true_cc": "MX",
+        "orig_cc": "BZ",
+        "new_cc": "MX",
+        "orig_km": 458.9,
+        "new_km": 730.5,
+        "delta_gs": -611.7,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "text_sign",
+          "road_sign",
+          "streetlight",
+          "road_marking",
+          "soil_surface"
+        ],
+        "cue_log_orig": -3.43,
+        "cue_log_new": -1.059
+      },
+      {
+        "id": "169666105043115",
+        "true_cc": "NI",
+        "orig_cc": "SV",
+        "new_cc": "GT",
+        "orig_km": 406.8,
+        "new_km": 674.8,
+        "delta_gs": -625.8,
+        "n_cues": 6,
+        "cue_cats": [
+          "utility_pole",
+          "fence_wall",
+          "vegetation",
+          "streetlight",
+          "building_roof",
+          "road_sign"
+        ],
+        "cue_log_orig": -2.791,
+        "cue_log_new": -1.498
+      },
+      {
+        "id": "1723056917880958",
+        "true_cc": "KZ",
+        "orig_cc": "KZ",
+        "new_cc": "RU",
+        "orig_km": 92.1,
+        "new_km": 306.9,
+        "delta_gs": -629.8,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "bollard",
+          "building_roof",
+          "guardrail",
+          "license_plate",
+          "utility_pole"
+        ],
+        "cue_log_orig": -3.231,
+        "cue_log_new": -0.925
+      },
+      {
+        "id": "3097055373864857",
+        "true_cc": "IT",
+        "orig_cc": "GR",
+        "new_cc": "TR",
+        "orig_km": 1379.6,
+        "new_km": 2189.4,
+        "delta_gs": -830.8,
+        "n_cues": 4,
+        "cue_cats": [
+          "vegetation",
+          "fence_wall",
+          "soil_surface",
+          "utility_pole"
+        ],
+        "cue_log_orig": -3.387,
+        "cue_log_new": -1.008
+      },
+      {
+        "id": "643822243517102",
+        "true_cc": "US",
+        "orig_cc": "US",
+        "new_cc": "CA",
+        "orig_km": 179.5,
+        "new_km": 514.6,
+        "delta_gs": -891.5,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "streetlight",
+          "vehicle",
+          "utility_pole",
+          "building_roof",
+          "vegetation"
+        ],
+        "cue_log_orig": -2.922,
+        "cue_log_new": -0.28
+      },
+      {
+        "id": "905449716698438",
+        "true_cc": "LK",
+        "orig_cc": "LK",
+        "new_cc": "IN",
+        "orig_km": 89.8,
+        "new_km": 406.1,
+        "delta_gs": -899.0,
+        "n_cues": 6,
+        "cue_cats": [
+          "license_plate",
+          "fence_wall",
+          "vegetation",
+          "road_marking",
+          "streetlight",
+          "guardrail"
+        ],
+        "cue_log_orig": -3.034,
+        "cue_log_new": -1.671
+      },
+      {
+        "id": "750688472837804",
+        "true_cc": "NE",
+        "orig_cc": "BF",
+        "new_cc": "ML",
+        "orig_km": 471.2,
+        "new_km": 974.8,
+        "delta_gs": -1044.2,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "utility_pole",
+          "text_sign",
+          "license_plate",
+          "streetlight",
+          "bollard"
+        ],
+        "cue_log_orig": -4.157,
+        "cue_log_new": -2.943
+      },
+      {
+        "id": "533445918034716",
+        "true_cc": "IQ",
+        "orig_cc": "IQ",
+        "new_cc": "SA",
+        "orig_km": 368.7,
+        "new_km": 862.7,
+        "delta_gs": -1100.6,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "text_sign",
+          "vehicle",
+          "fence_wall",
+          "streetlight",
+          "road_marking"
+        ],
+        "cue_log_orig": -4.299,
+        "cue_log_new": -2.177
+      },
+      {
+        "id": "183066797026123",
+        "true_cc": "CN",
+        "orig_cc": "CN",
+        "new_cc": "UZ",
+        "orig_km": 1799.9,
+        "new_km": 4232.7,
+        "delta_gs": -1203.8,
+        "n_cues": 6,
+        "cue_cats": [
+          "guardrail",
+          "fence_wall",
+          "utility_pole",
+          "license_plate",
+          "streetlight",
+          "road_sign"
+        ],
+        "cue_log_orig": -3.936,
+        "cue_log_new": -1.386
+      },
+      {
+        "id": "406155544136075",
+        "true_cc": "GW",
+        "orig_cc": "GW",
+        "new_cc": "ML",
+        "orig_km": 71.1,
+        "new_km": 821.1,
+        "delta_gs": -1882.7,
+        "n_cues": 6,
+        "cue_cats": [
+          "text_sign",
+          "building_roof",
+          "vegetation",
+          "fence_wall",
+          "streetlight",
+          "utility_pole"
+        ],
+        "cue_log_orig": -4.359,
+        "cue_log_new": -1.013
+      },
+      {
+        "id": "204485121341585",
+        "true_cc": "BQ",
+        "orig_cc": "CW",
+        "new_cc": "DO",
+        "orig_km": 93.9,
+        "new_km": 870.4,
+        "delta_gs": -1904.2,
+        "n_cues": 6,
+        "cue_cats": [
+          "vehicle",
+          "building_roof",
+          "vegetation",
+          "road_sign",
+          "text_sign",
+          "bollard"
+        ],
+        "cue_log_orig": -2.721,
+        "cue_log_new": -1.372
+      },
+      {
+        "id": "911041443008277",
+        "true_cc": "GT",
+        "orig_cc": "MX",
+        "new_cc": "TH",
+        "orig_km": 427.5,
+        "new_km": 16215.8,
+        "delta_gs": -3754.9,
+        "n_cues": 6,
+        "cue_cats": [
+          "text_sign",
+          "fence_wall",
+          "road_marking",
+          "license_plate",
+          "utility_pole",
+          "streetlight"
+        ],
+        "cue_log_orig": -2.761,
+        "cue_log_new": -1.536
+      },
+      {
+        "id": "508251003689727",
+        "true_cc": "TZ",
+        "orig_cc": "TZ",
+        "new_cc": "NG",
+        "orig_km": 25.0,
+        "new_km": 3828.9,
+        "delta_gs": -4532.4,
+        "n_cues": 6,
+        "cue_cats": [
+          "vegetation",
+          "utility_pole",
+          "building_roof",
+          "license_plate",
+          "fence_wall",
+          "streetlight"
+        ],
+        "cue_log_orig": -2.727,
+        "cue_log_new": -0.42
+      }
+    ],
+    "diag_curves": {
+      "alpha_0.00": [
+        {
+          "lam": 0.0,
+          "gs1": 2971.8,
+          "gs2": 2991.7,
+          "cc1_pct": 48.67,
+          "med1_km": 534.6,
+          "n_flips": 0,
+          "flip_wins": 0
+        },
+        {
+          "lam": 0.15,
+          "gs1": 2946.3,
+          "gs2": 2964.6,
+          "cc1_pct": 48.0,
+          "med1_km": 552.7,
+          "n_flips": 31,
+          "flip_wins": 12
+        },
+        {
+          "lam": 0.2,
+          "gs1": 2941.7,
+          "gs2": 2960.0,
+          "cc1_pct": 48.33,
+          "med1_km": 552.7,
+          "n_flips": 40,
+          "flip_wins": 15
+        },
+        {
+          "lam": 0.25,
+          "gs1": 2950.1,
+          "gs2": 2968.4,
+          "cc1_pct": 49.0,
+          "med1_km": 544.2,
+          "n_flips": 45,
+          "flip_wins": 20
+        },
+        {
+          "lam": 0.3,
+          "gs1": 2956.4,
+          "gs2": 2974.7,
+          "cc1_pct": 49.67,
+          "med1_km": 527.6,
+          "n_flips": 53,
+          "flip_wins": 24
+        },
+        {
+          "lam": 0.35,
+          "gs1": 2962.1,
+          "gs2": 2980.4,
+          "cc1_pct": 51.0,
+          "med1_km": 527.6,
+          "n_flips": 64,
+          "flip_wins": 31
+        },
+        {
+          "lam": 0.4,
+          "gs1": 2959.2,
+          "gs2": 2977.4,
+          "cc1_pct": 51.0,
+          "med1_km": 527.6,
+          "n_flips": 66,
+          "flip_wins": 31
+        },
+        {
+          "lam": 0.5,
+          "gs1": 2958.6,
+          "gs2": 2976.9,
+          "cc1_pct": 50.0,
+          "med1_km": 527.6,
+          "n_flips": 74,
+          "flip_wins": 37
+        },
+        {
+          "lam": 0.65,
+          "gs1": 2956.3,
+          "gs2": 2974.6,
+          "cc1_pct": 49.67,
+          "med1_km": 518.4,
+          "n_flips": 82,
+          "flip_wins": 42
+        },
+        {
+          "lam": 0.8,
+          "gs1": 2943.7,
+          "gs2": 2962.0,
+          "cc1_pct": 48.67,
+          "med1_km": 544.2,
+          "n_flips": 90,
+          "flip_wins": 44
+        }
+      ],
+      "alpha_0.25": [
+        {
+          "lam": 0.0,
+          "gs1": 2971.8,
+          "gs2": 2991.7,
+          "cc1_pct": 48.67,
+          "med1_km": 534.6,
+          "n_flips": 0,
+          "flip_wins": 0
+        },
+        {
+          "lam": 0.15,
+          "gs1": 2961.2,
+          "gs2": 2979.5,
+          "cc1_pct": 48.67,
+          "med1_km": 544.2,
+          "n_flips": 30,
+          "flip_wins": 12
+        },
+        {
+          "lam": 0.2,
+          "gs1": 2944.8,
+          "gs2": 2963.1,
+          "cc1_pct": 48.33,
+          "med1_km": 552.7,
+          "n_flips": 37,
+          "flip_wins": 13
+        },
+        {
+          "lam": 0.25,
+          "gs1": 2942.3,
+          "gs2": 2960.6,
+          "cc1_pct": 48.67,
+          "med1_km": 544.2,
+          "n_flips": 44,
+          "flip_wins": 17
+        },
+        {
+          "lam": 0.3,
+          "gs1": 2946.1,
+          "gs2": 2964.4,
+          "cc1_pct": 49.0,
+          "med1_km": 544.2,
+          "n_flips": 50,
+          "flip_wins": 21
+        },
+        {
+          "lam": 0.35,
+          "gs1": 2961.0,
+          "gs2": 2979.3,
+          "cc1_pct": 49.0,
+          "med1_km": 517.9,
+          "n_flips": 60,
+          "flip_wins": 28
+        },
+        {
+          "lam": 0.4,
+          "gs1": 2960.8,
+          "gs2": 2979.1,
+          "cc1_pct": 49.33,
+          "med1_km": 534.6,
+          "n_flips": 65,
+          "flip_wins": 30
+        },
+        {
+          "lam": 0.5,
+          "gs1": 2951.9,
+          "gs2": 2970.2,
+          "cc1_pct": 48.67,
+          "med1_km": 544.2,
+          "n_flips": 71,
+          "flip_wins": 32
+        },
+        {
+          "lam": 0.65,
+          "gs1": 2962.4,
+          "gs2": 2980.7,
+          "cc1_pct": 49.67,
+          "med1_km": 527.6,
+          "n_flips": 81,
+          "flip_wins": 40
+        },
+        {
+          "lam": 0.8,
+          "gs1": 2971.8,
+          "gs2": 2990.1,
+          "cc1_pct": 49.0,
+          "med1_km": 527.6,
+          "n_flips": 84,
+          "flip_wins": 42
+        }
+      ],
+      "alpha_0.35": [
+        {
+          "lam": 0.0,
+          "gs1": 2971.8,
+          "gs2": 2991.7,
+          "cc1_pct": 48.67,
+          "med1_km": 534.6,
+          "n_flips": 0,
+          "flip_wins": 0
+        },
+        {
+          "lam": 0.15,
+          "gs1": 2961.2,
+          "gs2": 2979.5,
+          "cc1_pct": 48.67,
+          "med1_km": 544.2,
+          "n_flips": 30,
+          "flip_wins": 12
+        },
+        {
+          "lam": 0.2,
+          "gs1": 2947.2,
+          "gs2": 2965.5,
+          "cc1_pct": 48.33,
+          "med1_km": 552.7,
+          "n_flips": 38,
+          "flip_wins": 15
+        },
+        {
+          "lam": 0.25,
+          "gs1": 2941.7,
+          "gs2": 2960.0,
+          "cc1_pct": 48.33,
+          "med1_km": 544.2,
+          "n_flips": 44,
+          "flip_wins": 17
+        },
+        {
+          "lam": 0.3,
+          "gs1": 2948.8,
+          "gs2": 2967.1,
+          "cc1_pct": 49.0,
+          "med1_km": 544.2,
+          "n_flips": 49,
+          "flip_wins": 22
+        },
+        {
+          "lam": 0.35,
+          "gs1": 2964.5,
+          "gs2": 2982.8,
+          "cc1_pct": 48.67,
+          "med1_km": 517.9,
+          "n_flips": 60,
+          "flip_wins": 27
+        },
+        {
+          "lam": 0.4,
+          "gs1": 2960.0,
+          "gs2": 2978.3,
+          "cc1_pct": 49.67,
+          "med1_km": 534.6,
+          "n_flips": 66,
+          "flip_wins": 30
+        },
+        {
+          "lam": 0.5,
+          "gs1": 2955.2,
+          "gs2": 2973.5,
+          "cc1_pct": 49.33,
+          "med1_km": 544.2,
+          "n_flips": 73,
+          "flip_wins": 34
+        },
+        {
+          "lam": 0.65,
+          "gs1": 2962.1,
+          "gs2": 2980.4,
+          "cc1_pct": 49.33,
+          "med1_km": 527.6,
+          "n_flips": 81,
+          "flip_wins": 40
+        },
+        {
+          "lam": 0.8,
+          "gs1": 2967.4,
+          "gs2": 2985.7,
+          "cc1_pct": 48.33,
+          "med1_km": 527.6,
+          "n_flips": 86,
+          "flip_wins": 41
+        }
+      ]
+    }
+  }
+}

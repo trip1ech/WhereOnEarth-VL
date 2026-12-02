@@ -1,0 +1,30 @@
+{
+  "version": "v2-14cue-pruned",
+  "description": "Pruned Top-14 high-signal GeoGuessr physical cue taxonomy validated by the 20-cue pilot and 3x3 visual backbone ablation. Drops 6 noisy/rare Tier-3 categories (fire_hydrant, mailbox, trash_bin, traffic_light, bus_stop, chevron_sign) into 2 fast GroundingDINO groups (7+7=14).",
+  "detector_groups": [
+    {
+      "group_id": "roadway_traffic",
+      "categories": [
+        {"id": "road_sign", "prompt": "traffic sign or road sign", "aliases": ["traffic sign", "road sign", "sign"], "min_area": 0.002, "max_area": 0.30},
+        {"id": "road_marking", "prompt": "painted road lane marking or crosswalk", "aliases": ["road lane marking", "lane marking", "marking", "crosswalk", "painted road"], "min_area": 0.004, "max_area": 0.40},
+        {"id": "guardrail", "prompt": "metal roadside guardrail or highway barrier", "aliases": ["guardrail", "highway barrier", "barrier", "metal roadside"], "min_area": 0.004, "max_area": 0.38},
+        {"id": "bollard", "prompt": "roadside bollard or kilometer marker post", "aliases": ["bollard", "marker post", "kilometer", "post"], "min_area": 0.0015, "max_area": 0.22},
+        {"id": "curb_sidewalk", "prompt": "roadside curb or sidewalk pavement", "aliases": ["curb", "sidewalk", "pavement"], "min_area": 0.005, "max_area": 0.40},
+        {"id": "soil_surface", "prompt": "roadside dirt soil or gravel road surface", "aliases": ["dirt", "soil", "gravel", "road surface", "surface"], "min_area": 0.008, "max_area": 0.42},
+        {"id": "license_plate", "prompt": "car license plate", "aliases": ["license plate", "plate"], "min_area": 0.001, "max_area": 0.15}
+      ]
+    },
+    {
+      "group_id": "utilities_structure_nature",
+      "categories": [
+        {"id": "utility_pole", "prompt": "utility pole or wooden electric power pole", "aliases": ["utility pole", "power pole", "electric", "wooden", "pole"], "min_area": 0.002, "max_area": 0.30},
+        {"id": "streetlight", "prompt": "street light lamp post", "aliases": ["street light", "lamp post", "lamp", "light"], "min_area": 0.002, "max_area": 0.28},
+        {"id": "building_roof", "prompt": "house roof or building facade", "aliases": ["house roof", "roof", "building facade", "building", "facade", "house"], "min_area": 0.008, "max_area": 0.42},
+        {"id": "fence_wall", "prompt": "roadside fence or stone wall", "aliases": ["fence", "stone wall", "wall"], "min_area": 0.005, "max_area": 0.40},
+        {"id": "vegetation", "prompt": "roadside tree palm tree or cactus", "aliases": ["tree", "palm", "cactus"], "min_area": 0.008, "max_area": 0.42},
+        {"id": "text_sign", "prompt": "shop sign billboard or street name sign", "aliases": ["shop sign", "billboard", "street name", "name sign"], "min_area": 0.002, "max_area": 0.32},
+        {"id": "vehicle", "prompt": "car truck motorcycle or bus on road", "aliases": ["car", "truck", "motorcycle", "bus"], "min_area": 0.004, "max_area": 0.38}
+      ]
+    }
+  ]
+}

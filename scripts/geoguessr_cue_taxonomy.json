@@ -1,0 +1,213 @@
+{
+  "version": "1.0",
+  "source_references": [
+    "Plonk It Beginner & Country Guides (plonkit.net)",
+    "GeoHints Physical Infrastructure Taxonomy (geohints.com)",
+    "GeoMetas / KnowYourGeo Road Furniture & Environmental Clues"
+  ],
+  "excluded_metas": [
+    "Google Street View camera-car racks/snorkels/antennas (not applicable to OSV-5M Mapillary)",
+    "Sky/clouds/horizon/sun position (excluded to prevent ViT sky-register shortcuts)",
+    "Photographer vehicle dashboard/windshield/hood/mirror/wiper (camera artifacts)"
+  ],
+  "detector_groups": [
+    {
+      "group_id": "road_traffic",
+      "name": "Roadway & Traffic Control",
+      "categories": [
+        {
+          "id": "road_sign",
+          "prompt": "traffic road sign",
+          "display_name": "Traffic / Road Sign (warning, speed, direction, stop, backplate)",
+          "why_discriminative": "Sign border colors, yellow diamond vs red triangle, font, arrow shapes, and mounting backplates vary sharply by country.",
+          "min_area": 0.0025,
+          "max_area": 0.25,
+          "is_text_like": true
+        },
+        {
+          "id": "chevron_sign",
+          "prompt": "chevron curve arrow sign",
+          "display_name": "Chevron Curve Arrow Sign",
+          "why_discriminative": "Black-on-yellow (US/CA/AU/LatAm) vs red-on-white (Europe/CL) vs black-on-white; border thickness and single/multi-arrow layout.",
+          "min_area": 0.002,
+          "max_area": 0.20,
+          "is_text_like": false
+        },
+        {
+          "id": "bollard",
+          "prompt": "roadside bollard or reflector post or kilometer stone",
+          "display_name": "Roadside Bollard / Reflector Post / Kilometer Stone",
+          "why_discriminative": "One of the highest-precision non-text GeoGuessr clues: color bands, reflector geometry, slant tops, and concrete km posts.",
+          "min_area": 0.002,
+          "max_area": 0.18,
+          "is_text_like": false
+        },
+        {
+          "id": "traffic_light",
+          "prompt": "traffic light",
+          "display_name": "Traffic Light (horizontal/vertical housing & backplate)",
+          "why_discriminative": "Horizontal overhead wires (North America) vs vertical corner poles (Europe/LatAm), yellow/black striped backplates, visor style.",
+          "min_area": 0.0025,
+          "max_area": 0.20,
+          "is_text_like": false
+        },
+        {
+          "id": "guardrail",
+          "prompt": "roadside guardrail or barrier",
+          "display_name": "Roadside Guardrail / Barrier (W-beam, box-beam, concrete)",
+          "why_discriminative": "W-beam vs box-beam vs concrete Jersey barriers, post material (wood/C-steel/round), and reflector tab colors.",
+          "min_area": 0.005,
+          "max_area": 0.35,
+          "is_text_like": false
+        },
+        {
+          "id": "road_marking",
+          "prompt": "painted road line marking or crosswalk",
+          "display_name": "Road Markings / Crosswalk",
+          "why_discriminative": "Yellow vs white center/outer lines, double-solid vs dashed patterns, zebra vs ladder crosswalks, directional arrows.",
+          "min_area": 0.008,
+          "max_area": 0.40,
+          "is_text_like": false
+        },
+        {
+          "id": "curb_sidewalk",
+          "prompt": "painted curb or paved sidewalk",
+          "display_name": "Painted Curb / Paved Sidewalk",
+          "why_discriminative": "Black-and-white striped curbs (LatAm/SE Asia), red/yellow curbs (US), red brick pavers (NL/UK), cobblestone/Portuguese mosaic.",
+          "min_area": 0.008,
+          "max_area": 0.40,
+          "is_text_like": false
+        }
+      ]
+    },
+    {
+      "group_id": "utility_furniture",
+      "name": "Utility, Street Furniture & Signage",
+      "categories": [
+        {
+          "id": "utility_pole",
+          "prompt": "utility pole or electricity pole",
+          "display_name": "Utility / Electricity Pole (material, cutouts, crossarm, plaque)",
+          "why_discriminative": "Holey concrete poles (HU/PL/RO), concrete ladder poles (BR), blue-plaque concrete poles (FR), yellow-black wraps (JP/TW/KR), wooden crossarms.",
+          "min_area": 0.003,
+          "max_area": 0.30,
+          "is_text_like": false
+        },
+        {
+          "id": "streetlight",
+          "prompt": "street lamp post",
+          "display_name": "Street Light / Lamp Post Geometry",
+          "why_discriminative": "Swan-neck, double-arm, cobra-head, concrete vs metal brackets, and wire-suspended lamps.",
+          "min_area": 0.003,
+          "max_area": 0.25,
+          "is_text_like": false
+        },
+        {
+          "id": "text_sign",
+          "prompt": "shop sign or billboard or street name sign",
+          "display_name": "Shop Sign / Billboard / Street Name Plaque",
+          "why_discriminative": "Script/alphabet, diacritics, phone formats, TLDs, and blue/green/wall-mounted street name & house number plaques.",
+          "min_area": 0.003,
+          "max_area": 0.35,
+          "is_text_like": true
+        },
+        {
+          "id": "bus_stop",
+          "prompt": "bus stop shelter or bus stop sign",
+          "display_name": "Bus Stop Shelter / Route Sign",
+          "why_discriminative": "Enclosure design, color scheme, roof geometry, and standardized municipal route-pole plates.",
+          "min_area": 0.005,
+          "max_area": 0.35,
+          "is_text_like": true
+        },
+        {
+          "id": "mailbox",
+          "prompt": "mailbox or post box",
+          "display_name": "Mailbox / Post Box",
+          "why_discriminative": "Post-mounted roadside boxes (US/CA), brick pillar boxes (AU/ZA), wall boxes (JP), national postal colors (red/yellow/blue).",
+          "min_area": 0.002,
+          "max_area": 0.18,
+          "is_text_like": false
+        },
+        {
+          "id": "trash_bin",
+          "prompt": "street trash bin or garbage can",
+          "display_name": "Street Trash Bin / Municipal Waste Can",
+          "why_discriminative": "City- and country-standardized waste bin frames, colors, and mounting styles.",
+          "min_area": 0.0025,
+          "max_area": 0.20,
+          "is_text_like": false
+        },
+        {
+          "id": "fire_hydrant",
+          "prompt": "fire hydrant",
+          "display_name": "Fire Hydrant",
+          "why_discriminative": "Multi-cap color-coded metal pillars (US/CA) vs European wall plates vs East Asian compact standpipes.",
+          "min_area": 0.002,
+          "max_area": 0.15,
+          "is_text_like": false
+        }
+      ]
+    },
+    {
+      "group_id": "arch_vehicle_nature",
+      "name": "Architecture, Vehicles & Natural Ground",
+      "categories": [
+        {
+          "id": "license_plate",
+          "prompt": "vehicle license plate",
+          "display_name": "Vehicle License Plate (color, blue band, aspect ratio)",
+          "why_discriminative": "EU blue left strip, yellow rear plates (UK/NL/LU/CY/IL), Mercosur blue top band, US/JP short aspect ratios, green/black plates.",
+          "min_area": 0.0015,
+          "max_area": 0.12,
+          "is_text_like": true
+        },
+        {
+          "id": "vehicle",
+          "prompt": "car or truck or bus or tuk-tuk or motorcycle",
+          "display_name": "Local Vehicle Fleet (kei car, pickup, tuk-tuk, taxi/bus)",
+          "why_discriminative": "Regional vehicle fleets (Japanese kei cars, SE Asian scooters/tuk-tuks, US pickup trucks, European hatchbacks, local taxi liveries).",
+          "min_area": 0.006,
+          "max_area": 0.35,
+          "is_text_like": false
+        },
+        {
+          "id": "building_roof",
+          "prompt": "building roof or facade or rooftop water tank",
+          "display_name": "Building Roof / Facade / Rooftop Water Tank & Solar",
+          "why_discriminative": "Mediterranean terracotta tiles, Nordic steep dark roofs, flat concrete terraces, Indian black Sintex / Mexican Rotoplas / Middle Eastern solar water tanks.",
+          "min_area": 0.01,
+          "max_area": 0.40,
+          "is_text_like": false
+        },
+        {
+          "id": "fence_wall",
+          "prompt": "fence or stone wall or gate",
+          "display_name": "Fence / Stone Wall / Courtyard Gate",
+          "why_discriminative": "Dry-stone walls (UK/IE), star-picket wire (AU), split-rail/white vinyl (US), corrugated blue/grey metal fences (RU/Eastern Europe).",
+          "min_area": 0.008,
+          "max_area": 0.38,
+          "is_text_like": false
+        },
+        {
+          "id": "vegetation",
+          "prompt": "roadside tree or palm tree or cactus or hedge",
+          "display_name": "Diagnostic Flora (palm, eucalyptus, birch, cactus, hedgerow)",
+          "why_discriminative": "Biome-diagnostic flora: eucalyptus (AU/PT), silver birch (Nordics/RU), oil palm/banana (tropics), trimmed hedgerows (UK/IE).",
+          "min_area": 0.01,
+          "max_area": 0.40,
+          "is_text_like": false
+        },
+        {
+          "id": "soil_surface",
+          "prompt": "red dirt or roadside soil or gravel road surface",
+          "display_name": "Soil Color & Road Surface (red dirt, black soil, gravel, cobbles)",
+          "why_discriminative": "Red iron-rich soil (BR/AU/SE Asia/Africa), black chernozem (UA/RU), red/dark asphalt aggregates, volcanic gravel.",
+          "min_area": 0.01,
+          "max_area": 0.40,
+          "is_text_like": false
+        }
+      ]
+    }
+  ]
+}
